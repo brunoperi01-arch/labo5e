@@ -1,0 +1,1901 @@
+[
+  {
+    "id": "physique-chimie",
+    "nom": "Physique-Chimie",
+    "icone": "⚛",
+    "couleur": "#6C5CE7",
+    "chapitres": [
+      {
+        "id": "melanges",
+        "titre": "Mélanges et corps purs",
+        "sous": "Homogène, hétérogène, dissolution",
+        "couleur": "#6C5CE7",
+        "fiche": [
+          "Un CORPS PUR est constitué d'une seule sorte de matière (ex : eau distillée, sel pur).",
+          "Un MÉLANGE contient plusieurs constituants. Il est HÉTÉROGÈNE si on distingue les constituants (eau + sable), HOMOGÈNE si on ne les distingue pas (eau salée).",
+          "Deux liquides sont MISCIBLES s'ils se mélangent (eau + sirop), NON MISCIBLES sinon (eau + huile).",
+          "La DISSOLUTION : on dissout un SOLUTÉ (le sel) dans un SOLVANT (l'eau) pour obtenir une SOLUTION.",
+          "Lors d'une dissolution, la masse se conserve : masse de la solution = masse du solvant + masse du soluté."
+        ],
+        "questions": [
+          {
+            "q": "Un mélange où l'on distingue les constituants est…",
+            "choix": [
+              "homogène",
+              "hétérogène",
+              "pur",
+              "gazeux"
+            ],
+            "bonne": 1,
+            "explication": "Si on distingue les constituants (eau + sable), le mélange est hétérogène."
+          },
+          {
+            "q": "L'eau salée est un mélange…",
+            "choix": [
+              "hétérogène",
+              "homogène",
+              "non miscible",
+              "impur solide"
+            ],
+            "bonne": 1,
+            "explication": "On ne distingue pas le sel dissous : le mélange est homogène."
+          },
+          {
+            "q": "L'eau et l'huile sont deux liquides…",
+            "choix": [
+              "miscibles",
+              "non miscibles",
+              "identiques",
+              "solides"
+            ],
+            "bonne": 1,
+            "explication": "L'eau et l'huile ne se mélangent pas : ils sont non miscibles."
+          },
+          {
+            "q": "Dans une dissolution, le corps que l'on dissout s'appelle le…",
+            "choix": [
+              "solvant",
+              "soluté",
+              "solution",
+              "mélange"
+            ],
+            "bonne": 1,
+            "explication": "Le soluté (ex : le sel) est dissous dans le solvant (ex : l'eau)."
+          },
+          {
+            "q": "Quand on dissout 5 g de sel dans 100 g d'eau, la solution pèse…",
+            "choix": [
+              "95 g",
+              "100 g",
+              "105 g",
+              "5 g"
+            ],
+            "bonne": 2,
+            "explication": "La masse se conserve : 100 + 5 = 105 g."
+          },
+          {
+            "q": "Un corps pur est constitué…",
+            "choix": [
+              "de plusieurs matières",
+              "d'une seule sorte de matière",
+              "de sable et d'eau",
+              "d'air uniquement"
+            ],
+            "bonne": 1,
+            "explication": "Un corps pur ne contient qu'une seule sorte de matière."
+          },
+          {
+            "q": "L'eau + sirop de menthe donne un mélange…",
+            "choix": [
+              "hétérogène",
+              "homogène",
+              "non miscible",
+              "solide"
+            ],
+            "bonne": 1,
+            "explication": "Le sirop se mélange totalement à l'eau : mélange homogène."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le liquide qui dissout le soluté ?",
+            "reponses": [
+              "solvant",
+              "le solvant"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le solvant (souvent l'eau)."
+          },
+          {
+            "type": "saisie",
+            "q": "Un mélange où l'on NE distingue PAS les constituants est dit ……",
+            "reponses": [
+              "homogene",
+              "homogène"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un mélange homogène."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : eau + huile sont deux liquides non ……",
+            "reponses": [
+              "miscibles",
+              "miscible"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ils sont non miscibles."
+          }
+        ]
+      },
+      {
+        "id": "etats-5e",
+        "titre": "Les états de la matière",
+        "sous": "Solide, liquide, gaz",
+        "couleur": "#00B894",
+        "fiche": [
+          "La matière existe sous 3 états : SOLIDE (forme propre), LIQUIDE (prend la forme du récipient), GAZEUX (occupe tout l'espace).",
+          "Un solide a une forme propre. Un liquide a une surface libre horizontale. Un gaz est compressible et se répand partout.",
+          "Les changements d'état : fusion (solide→liquide), solidification (liquide→solide), vaporisation (liquide→gaz), liquéfaction (gaz→liquide).",
+          "L'eau pure gèle (se solidifie) à 0 °C et bout à 100 °C sous pression normale.",
+          "Lors d'un changement d'état, la MASSE se conserve, mais le volume peut changer."
+        ],
+        "questions": [
+          {
+            "q": "Dans quel état la matière occupe-t-elle tout l'espace disponible ?",
+            "choix": [
+              "solide",
+              "liquide",
+              "gazeux",
+              "aucun"
+            ],
+            "bonne": 2,
+            "explication": "Un gaz occupe tout l'espace disponible et est compressible."
+          },
+          {
+            "q": "Le passage de l'état liquide à solide s'appelle…",
+            "choix": [
+              "la fusion",
+              "la solidification",
+              "la vaporisation",
+              "la liquéfaction"
+            ],
+            "bonne": 1,
+            "explication": "Liquide → solide = solidification (ex : l'eau qui gèle)."
+          },
+          {
+            "q": "À quelle température l'eau pure bout-elle (pression normale) ?",
+            "choix": [
+              "0 °C",
+              "50 °C",
+              "100 °C",
+              "10 °C"
+            ],
+            "bonne": 2,
+            "explication": "L'eau pure bout à 100 °C sous pression atmosphérique normale."
+          },
+          {
+            "q": "Un liquide se reconnaît à…",
+            "choix": [
+              "sa forme propre",
+              "sa surface libre horizontale",
+              "sa couleur",
+              "son poids nul"
+            ],
+            "bonne": 1,
+            "explication": "Au repos, un liquide présente une surface libre horizontale."
+          },
+          {
+            "q": "La fusion, c'est le passage de…",
+            "choix": [
+              "solide à liquide",
+              "liquide à gaz",
+              "gaz à liquide",
+              "liquide à solide"
+            ],
+            "bonne": 0,
+            "explication": "Fusion = solide → liquide (ex : un glaçon qui fond)."
+          },
+          {
+            "q": "Lors d'un changement d'état, la masse…",
+            "choix": [
+              "augmente",
+              "se conserve",
+              "diminue",
+              "disparaît"
+            ],
+            "bonne": 1,
+            "explication": "La masse se conserve lors d'un changement d'état."
+          },
+          {
+            "q": "Quel état a une forme propre ?",
+            "choix": [
+              "le solide",
+              "le liquide",
+              "le gaz",
+              "aucun"
+            ],
+            "bonne": 0,
+            "explication": "Le solide possède une forme propre, qui ne change pas seule."
+          },
+          {
+            "type": "saisie",
+            "q": "À quelle température (°C) l'eau pure se solidifie-t-elle ?",
+            "reponses": [
+              "0",
+              "0°c",
+              "0 °c"
+            ],
+            "placeholder": "un nombre",
+            "explication": "L'eau pure gèle à 0 °C."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle le passage de l'état solide à liquide ?",
+            "reponses": [
+              "fusion",
+              "la fusion"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la fusion."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel état de la matière est facilement compressible ?",
+            "reponses": [
+              "gaz",
+              "gazeux",
+              "le gaz",
+              "l'etat gazeux"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le gaz est compressible."
+          }
+        ]
+      },
+      {
+        "id": "circuits-5e",
+        "titre": "Les circuits électriques",
+        "sous": "Circuit simple, conducteurs, isolants",
+        "couleur": "#F39C12",
+        "fiche": [
+          "Un circuit électrique simple comprend un GÉNÉRATEUR (pile), des fils de connexion et un RÉCEPTEUR (lampe, moteur).",
+          "Le courant ne circule que si le circuit est FERMÉ (une boucle complète). S'il est OUVERT (interrupteur ouvert), rien ne fonctionne.",
+          "Un matériau CONDUCTEUR laisse passer le courant (les métaux : cuivre, fer). Un ISOLANT ne le laisse pas passer (plastique, bois, verre).",
+          "Un court-circuit se produit quand le courant passe par un chemin sans récepteur : c'est dangereux (échauffement).",
+          "Dans un circuit en boucle simple, tous les composants sont traversés par le même courant."
+        ],
+        "questions": [
+          {
+            "q": "Quel composant fournit l'énergie au circuit ?",
+            "choix": [
+              "la lampe",
+              "le générateur (pile)",
+              "le fil",
+              "l'interrupteur"
+            ],
+            "bonne": 1,
+            "explication": "Le générateur (pile) fournit l'énergie électrique."
+          },
+          {
+            "q": "Le courant circule seulement si le circuit est…",
+            "choix": [
+              "ouvert",
+              "fermé",
+              "cassé",
+              "en plastique"
+            ],
+            "bonne": 1,
+            "explication": "Le courant ne circule que dans un circuit fermé (boucle complète)."
+          },
+          {
+            "q": "Lequel de ces matériaux est un conducteur ?",
+            "choix": [
+              "le plastique",
+              "le cuivre",
+              "le bois",
+              "le verre"
+            ],
+            "bonne": 1,
+            "explication": "Le cuivre est un métal : c'est un bon conducteur."
+          },
+          {
+            "q": "Lequel de ces matériaux est un isolant ?",
+            "choix": [
+              "le fer",
+              "l'aluminium",
+              "le plastique",
+              "le cuivre"
+            ],
+            "bonne": 2,
+            "explication": "Le plastique est un isolant : il ne laisse pas passer le courant."
+          },
+          {
+            "q": "Quand l'interrupteur est ouvert, la lampe est…",
+            "choix": [
+              "allumée",
+              "éteinte",
+              "cassée",
+              "plus brillante"
+            ],
+            "bonne": 1,
+            "explication": "Circuit ouvert = le courant ne passe pas, la lampe est éteinte."
+          },
+          {
+            "q": "Les métaux sont en général…",
+            "choix": [
+              "des isolants",
+              "des conducteurs",
+              "transparents",
+              "liquides"
+            ],
+            "bonne": 1,
+            "explication": "Les métaux sont de bons conducteurs de courant."
+          },
+          {
+            "q": "Un récepteur dans un circuit, c'est par exemple…",
+            "choix": [
+              "la pile",
+              "une lampe",
+              "le fil",
+              "l'air"
+            ],
+            "bonne": 1,
+            "explication": "Une lampe ou un moteur est un récepteur : il utilise l'énergie."
+          },
+          {
+            "type": "saisie",
+            "q": "Un matériau qui laisse passer le courant est un ……",
+            "reponses": [
+              "conducteur",
+              "un conducteur"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un conducteur (ex : les métaux)."
+          },
+          {
+            "type": "saisie",
+            "q": "Un matériau qui ne laisse pas passer le courant est un ……",
+            "reponses": [
+              "isolant",
+              "un isolant"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un isolant (ex : plastique, bois)."
+          },
+          {
+            "type": "saisie",
+            "q": "Pour que le courant circule, le circuit doit être … (ouvert ou fermé ?)",
+            "reponses": [
+              "ferme",
+              "fermé"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le circuit doit être fermé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maths",
+    "nom": "Mathématiques",
+    "icone": "➗",
+    "couleur": "#0984E3",
+    "chapitres": [
+      {
+        "id": "priorites",
+        "titre": "Priorités et fractions",
+        "sous": "Ordre des calculs, fractions simples",
+        "couleur": "#0984E3",
+        "fiche": [
+          "Dans un calcul, on effectue d'abord les MULTIPLICATIONS et DIVISIONS, puis les ADDITIONS et SOUSTRACTIONS.",
+          "Les PARENTHÈSES sont prioritaires : on calcule ce qu'elles contiennent en premier.",
+          "Ex : 2 + 3 × 4 = 2 + 12 = 14 (pas 20).",
+          "Une FRACTION a/b : a est le numérateur, b le dénominateur. Ex : 3/4 = 3 parts sur 4.",
+          "Pour additionner deux fractions de MÊME dénominateur, on additionne les numérateurs : 1/5 + 2/5 = 3/5."
+        ],
+        "questions": [
+          {
+            "q": "Combien vaut 2 + 3 × 4 ?",
+            "choix": [
+              "14",
+              "20",
+              "24",
+              "9"
+            ],
+            "bonne": 0,
+            "explication": "La multiplication d'abord : 3×4=12, puis 2+12=14."
+          },
+          {
+            "q": "Combien vaut (2 + 3) × 4 ?",
+            "choix": [
+              "14",
+              "20",
+              "9",
+              "24"
+            ],
+            "bonne": 1,
+            "explication": "Parenthèses d'abord : (2+3)=5, puis 5×4=20."
+          },
+          {
+            "q": "Dans la fraction 3/4, quel est le dénominateur ?",
+            "choix": [
+              "3",
+              "4",
+              "7",
+              "1"
+            ],
+            "bonne": 1,
+            "explication": "Le dénominateur est le nombre du bas : 4."
+          },
+          {
+            "q": "Combien vaut 1/5 + 2/5 ?",
+            "choix": [
+              "3/10",
+              "3/5",
+              "2/25",
+              "1/5"
+            ],
+            "bonne": 1,
+            "explication": "Même dénominateur : on additionne les numérateurs, 1+2=3, donc 3/5."
+          },
+          {
+            "q": "Combien vaut 10 − 2 × 3 ?",
+            "choix": [
+              "24",
+              "4",
+              "8",
+              "6"
+            ],
+            "bonne": 1,
+            "explication": "Multiplication d'abord : 2×3=6, puis 10−6=4."
+          },
+          {
+            "q": "Quelle opération fait-on en premier dans 5 × (4 − 1) ?",
+            "choix": [
+              "la multiplication",
+              "la parenthèse (4−1)",
+              "rien",
+              "l'addition"
+            ],
+            "bonne": 1,
+            "explication": "Les parenthèses sont prioritaires : 4−1=3, puis 5×3=15."
+          },
+          {
+            "q": "La fraction 2/4 est égale à…",
+            "choix": [
+              "1/2",
+              "2/2",
+              "4/2",
+              "1/4"
+            ],
+            "bonne": 0,
+            "explication": "2/4 se simplifie en 1/2 (on divise en haut et en bas par 2)."
+          },
+          {
+            "type": "saisie",
+            "q": "Calcule : 6 + 2 × 5. Écris le résultat.",
+            "reponses": [
+              "16"
+            ],
+            "placeholder": "un nombre",
+            "explication": "2×5=10, puis 6+10=16."
+          },
+          {
+            "type": "saisie",
+            "q": "Calcule : 3/7 + 2/7. Écris la fraction (ex : 5/7).",
+            "reponses": [
+              "5/7"
+            ],
+            "placeholder": "une fraction",
+            "explication": "Même dénominateur : 3+2=5, donc 5/7."
+          },
+          {
+            "type": "saisie",
+            "q": "Calcule : (8 − 3) × 2. Écris le résultat.",
+            "reponses": [
+              "10"
+            ],
+            "placeholder": "un nombre",
+            "explication": "Parenthèse d'abord : 8−3=5, puis 5×2=10."
+          }
+        ]
+      },
+      {
+        "id": "angles-triangles",
+        "titre": "Angles et triangles",
+        "sous": "Somme des angles, symétrie",
+        "couleur": "#00CEC9",
+        "fiche": [
+          "La somme des angles d'un TRIANGLE est toujours égale à 180°.",
+          "Un triangle ISOCÈLE a deux côtés de même longueur (et deux angles égaux).",
+          "Un triangle ÉQUILATÉRAL a ses trois côtés égaux et ses trois angles de 60°.",
+          "Un angle DROIT mesure 90°, un angle PLAT mesure 180°.",
+          "La SYMÉTRIE CENTRALE transforme une figure par rapport à un point (le centre) : la figure est retournée (demi-tour)."
+        ],
+        "questions": [
+          {
+            "q": "Quelle est la somme des angles d'un triangle ?",
+            "choix": [
+              "90°",
+              "180°",
+              "360°",
+              "100°"
+            ],
+            "bonne": 1,
+            "explication": "La somme des angles d'un triangle vaut toujours 180°."
+          },
+          {
+            "q": "Dans un triangle, deux angles valent 60° et 70°. Le troisième vaut…",
+            "choix": [
+              "50°",
+              "60°",
+              "40°",
+              "130°"
+            ],
+            "bonne": 0,
+            "explication": "180 − (60 + 70) = 180 − 130 = 50°."
+          },
+          {
+            "q": "Un triangle équilatéral a des angles de…",
+            "choix": [
+              "90°",
+              "45°",
+              "60°",
+              "30°"
+            ],
+            "bonne": 2,
+            "explication": "Trois angles égaux : 180 ÷ 3 = 60° chacun."
+          },
+          {
+            "q": "Un angle droit mesure…",
+            "choix": [
+              "45°",
+              "90°",
+              "180°",
+              "360°"
+            ],
+            "bonne": 1,
+            "explication": "Un angle droit mesure 90°."
+          },
+          {
+            "q": "Un triangle isocèle a…",
+            "choix": [
+              "3 côtés égaux",
+              "2 côtés égaux",
+              "aucun côté égal",
+              "4 côtés"
+            ],
+            "bonne": 1,
+            "explication": "Un triangle isocèle a deux côtés (et deux angles) égaux."
+          },
+          {
+            "q": "La symétrie centrale se fait par rapport à…",
+            "choix": [
+              "une droite",
+              "un point",
+              "un cercle",
+              "un angle"
+            ],
+            "bonne": 1,
+            "explication": "La symétrie centrale se fait par rapport à un point (le centre)."
+          },
+          {
+            "q": "Un angle plat mesure…",
+            "choix": [
+              "90°",
+              "180°",
+              "360°",
+              "45°"
+            ],
+            "bonne": 1,
+            "explication": "Un angle plat mesure 180°."
+          },
+          {
+            "type": "saisie",
+            "q": "Dans un triangle, deux angles valent 90° et 40°. Combien vaut le troisième (en degrés) ?",
+            "reponses": [
+              "50",
+              "50°"
+            ],
+            "placeholder": "un nombre",
+            "explication": "180 − (90 + 40) = 50°."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien de degrés mesure la somme des angles d'un triangle ?",
+            "reponses": [
+              "180",
+              "180°"
+            ],
+            "placeholder": "un nombre",
+            "explication": "Toujours 180°."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un triangle dont les 3 côtés sont égaux ?",
+            "reponses": [
+              "equilateral",
+              "équilatéral",
+              "triangle equilateral",
+              "triangle équilatéral"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un triangle équilatéral."
+          }
+        ]
+      },
+      {
+        "id": "proportionnalite-5e",
+        "titre": "La proportionnalité",
+        "sous": "Tableaux, pourcentages simples",
+        "couleur": "#6C5CE7",
+        "fiche": [
+          "Deux grandeurs sont proportionnelles si on passe de l'une à l'autre en multipliant toujours par le même nombre (le COEFFICIENT).",
+          "Dans un tableau de proportionnalité, chaque valeur d'une ligne s'obtient en multipliant l'autre par le coefficient.",
+          "Prendre un pourcentage, c'est multiplier par ce pourcentage divisé par 100. Ex : 50 % de 40 = 20.",
+          "Une situation de proportionnalité : prix selon la quantité, distance selon le temps à vitesse constante.",
+          "Pour trouver une valeur manquante, on peut passer par la valeur de 1 (unité)."
+        ],
+        "questions": [
+          {
+            "q": "Deux grandeurs proportionnelles se calculent en…",
+            "choix": [
+              "additionnant un nombre",
+              "multipliant par un même nombre",
+              "soustrayant",
+              "divisant au hasard"
+            ],
+            "bonne": 1,
+            "explication": "On multiplie toujours par le même coefficient de proportionnalité."
+          },
+          {
+            "q": "Combien font 50 % de 40 ?",
+            "choix": [
+              "10",
+              "20",
+              "40",
+              "4"
+            ],
+            "bonne": 1,
+            "explication": "50 %, c'est la moitié : 40 ÷ 2 = 20."
+          },
+          {
+            "q": "Combien font 10 % de 50 ?",
+            "choix": [
+              "5",
+              "10",
+              "50",
+              "1"
+            ],
+            "bonne": 0,
+            "explication": "10 % de 50 = 50 × 10/100 = 5."
+          },
+          {
+            "q": "Si 2 croissants coûtent 3 €, combien coûtent 4 croissants ?",
+            "choix": [
+              "5 €",
+              "6 €",
+              "7 €",
+              "8 €"
+            ],
+            "bonne": 1,
+            "explication": "4 croissants = 2 × 2 croissants = 2 × 3 = 6 €."
+          },
+          {
+            "q": "Combien font 25 % de 100 ?",
+            "choix": [
+              "25",
+              "50",
+              "75",
+              "10"
+            ],
+            "bonne": 0,
+            "explication": "25 % de 100 = 25."
+          },
+          {
+            "q": "Le nombre par lequel on multiplie dans un tableau de proportionnalité s'appelle…",
+            "choix": [
+              "le total",
+              "le coefficient",
+              "la moyenne",
+              "le reste"
+            ],
+            "bonne": 1,
+            "explication": "C'est le coefficient de proportionnalité."
+          },
+          {
+            "q": "Si 1 kg de pommes coûte 3 €, 3 kg coûtent…",
+            "choix": [
+              "6 €",
+              "9 €",
+              "3 €",
+              "12 €"
+            ],
+            "bonne": 1,
+            "explication": "3 × 3 = 9 €."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien font 50 % de 80 ? Écris le résultat.",
+            "reponses": [
+              "40"
+            ],
+            "placeholder": "un nombre",
+            "explication": "La moitié de 80 = 40."
+          },
+          {
+            "type": "saisie",
+            "q": "Si 3 cahiers coûtent 6 €, combien coûte 1 cahier (en €) ?",
+            "reponses": [
+              "2",
+              "2€",
+              "2 €"
+            ],
+            "placeholder": "un nombre",
+            "explication": "6 ÷ 3 = 2 € le cahier."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien font 10 % de 90 ? Écris le résultat.",
+            "reponses": [
+              "9"
+            ],
+            "placeholder": "un nombre",
+            "explication": "10 % de 90 = 9."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "svt",
+    "nom": "SVT",
+    "icone": "🧬",
+    "couleur": "#00B894",
+    "chapitres": [
+      {
+        "id": "digestion",
+        "titre": "La digestion",
+        "sous": "Des aliments aux nutriments",
+        "couleur": "#00B894",
+        "fiche": [
+          "La DIGESTION transforme les aliments en petites molécules : les NUTRIMENTS.",
+          "Les aliments parcourent le TUBE DIGESTIF : bouche → œsophage → estomac → intestin.",
+          "Dans la bouche, les dents broient les aliments et la salive commence la digestion.",
+          "Les nutriments passent dans le SANG à travers la paroi de l'intestin grêle : c'est l'absorption intestinale.",
+          "Le sang distribue ensuite les nutriments à tous les organes du corps."
+        ],
+        "questions": [
+          {
+            "q": "La digestion transforme les aliments en…",
+            "choix": [
+              "déchets uniquement",
+              "nutriments",
+              "muscles",
+              "os"
+            ],
+            "bonne": 1,
+            "explication": "La digestion transforme les aliments en nutriments assimilables."
+          },
+          {
+            "q": "Quel est le bon ordre du tube digestif ?",
+            "choix": [
+              "bouche → estomac → œsophage → intestin",
+              "bouche → œsophage → estomac → intestin",
+              "estomac → bouche → intestin",
+              "intestin → bouche → estomac"
+            ],
+            "bonne": 1,
+            "explication": "Bouche → œsophage → estomac → intestin."
+          },
+          {
+            "q": "Où les nutriments passent-ils dans le sang ?",
+            "choix": [
+              "dans l'estomac",
+              "dans l'intestin grêle",
+              "dans la bouche",
+              "dans les poumons"
+            ],
+            "bonne": 1,
+            "explication": "L'absorption se fait à travers la paroi de l'intestin grêle."
+          },
+          {
+            "q": "Dans la bouche, que font les dents ?",
+            "choix": [
+              "elles broient les aliments",
+              "elles absorbent le sang",
+              "elles produisent des nutriments",
+              "rien"
+            ],
+            "bonne": 0,
+            "explication": "Les dents broient (mâchent) les aliments ; la salive commence la digestion."
+          },
+          {
+            "q": "Qui transporte les nutriments jusqu'aux organes ?",
+            "choix": [
+              "l'air",
+              "le sang",
+              "la salive",
+              "les os"
+            ],
+            "bonne": 1,
+            "explication": "Le sang distribue les nutriments à tous les organes."
+          },
+          {
+            "q": "Comment appelle-t-on le passage des nutriments dans le sang ?",
+            "choix": [
+              "la digestion",
+              "l'absorption intestinale",
+              "la respiration",
+              "la circulation"
+            ],
+            "bonne": 1,
+            "explication": "C'est l'absorption intestinale, dans l'intestin grêle."
+          },
+          {
+            "q": "Les petites molécules issues des aliments sont…",
+            "choix": [
+              "les nutriments",
+              "les nerfs",
+              "les alvéoles",
+              "les globules"
+            ],
+            "bonne": 0,
+            "explication": "Ce sont les nutriments."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on les petites molécules issues de la digestion ?",
+            "reponses": [
+              "nutriments",
+              "les nutriments",
+              "nutriment"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ce sont les nutriments."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel organe, situé après l'œsophage, brasse les aliments ? (l'……)",
+            "reponses": [
+              "estomac",
+              "l'estomac"
+            ],
+            "placeholder": "un organe",
+            "explication": "C'est l'estomac."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : les nutriments passent dans le … à travers l'intestin.",
+            "reponses": [
+              "sang",
+              "le sang"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ils passent dans le sang."
+          }
+        ]
+      },
+      {
+        "id": "respiration-5e",
+        "titre": "La respiration",
+        "sous": "Dioxygène et dioxyde de carbone",
+        "couleur": "#C0392B",
+        "fiche": [
+          "Respirer, c'est absorber du DIOXYGÈNE et rejeter du DIOXYDE DE CARBONE.",
+          "L'air entre par le nez ou la bouche, passe par la trachée et arrive aux POUMONS.",
+          "Dans les poumons, les échanges gazeux se font au niveau de petits sacs : les ALVÉOLES.",
+          "Le dioxygène passe dans le sang ; le dioxyde de carbone est rejeté vers l'extérieur.",
+          "Les mouvements respiratoires sont l'INSPIRATION (l'air entre) et l'EXPIRATION (l'air sort)."
+        ],
+        "questions": [
+          {
+            "q": "Respirer, c'est absorber du dioxygène et rejeter du…",
+            "choix": [
+              "dioxyde de carbone",
+              "sang",
+              "sucre",
+              "eau salée"
+            ],
+            "bonne": 0,
+            "explication": "On absorbe le dioxygène et on rejette le dioxyde de carbone."
+          },
+          {
+            "q": "Dans quel organe se font les échanges gazeux ?",
+            "choix": [
+              "l'estomac",
+              "les poumons",
+              "le cœur",
+              "le foie"
+            ],
+            "bonne": 1,
+            "explication": "Les échanges gazeux ont lieu dans les poumons."
+          },
+          {
+            "q": "Comment s'appellent les petits sacs des poumons ?",
+            "choix": [
+              "les neurones",
+              "les alvéoles",
+              "les artères",
+              "les nutriments"
+            ],
+            "bonne": 1,
+            "explication": "Ce sont les alvéoles pulmonaires."
+          },
+          {
+            "q": "Quand l'air entre dans les poumons, c'est…",
+            "choix": [
+              "l'expiration",
+              "l'inspiration",
+              "la digestion",
+              "la circulation"
+            ],
+            "bonne": 1,
+            "explication": "L'inspiration : l'air entre. L'expiration : l'air sort."
+          },
+          {
+            "q": "Quel gaz passe des poumons vers le sang ?",
+            "choix": [
+              "le dioxyde de carbone",
+              "le dioxygène",
+              "l'azote",
+              "la vapeur"
+            ],
+            "bonne": 1,
+            "explication": "Le dioxygène passe dans le sang au niveau des alvéoles."
+          },
+          {
+            "q": "Par où l'air passe-t-il avant d'atteindre les poumons ?",
+            "choix": [
+              "l'estomac",
+              "la trachée",
+              "l'intestin",
+              "le cœur"
+            ],
+            "bonne": 1,
+            "explication": "L'air passe par la trachée pour rejoindre les poumons."
+          },
+          {
+            "q": "L'expiration, c'est quand l'air…",
+            "choix": [
+              "entre",
+              "sort",
+              "s'arrête",
+              "chauffe"
+            ],
+            "bonne": 1,
+            "explication": "À l'expiration, l'air sort des poumons."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel gaz est absorbé lors de la respiration ?",
+            "reponses": [
+              "dioxygene",
+              "dioxygène",
+              "le dioxygene",
+              "le dioxygène",
+              "oxygene",
+              "oxygène",
+              "o2"
+            ],
+            "placeholder": "un gaz",
+            "explication": "Le dioxygène (O₂)."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel gaz est rejeté lors de la respiration ? (dioxyde de ……)",
+            "reponses": [
+              "carbone",
+              "dioxyde de carbone",
+              "co2",
+              "co₂"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le dioxyde de carbone (CO₂)."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : les échanges gazeux se font dans les … des poumons.",
+            "reponses": [
+              "alveoles",
+              "alvéoles",
+              "alveole",
+              "alvéole"
+            ],
+            "placeholder": "un mot",
+            "explication": "Dans les alvéoles."
+          }
+        ]
+      },
+      {
+        "id": "alimentation",
+        "titre": "Alimentation et santé",
+        "sous": "Manger équilibré",
+        "couleur": "#E17055",
+        "fiche": [
+          "Une alimentation ÉQUILIBRÉE apporte tout ce dont le corps a besoin, en bonnes quantités et variée.",
+          "Les aliments apportent de l'ÉNERGIE (mesurée en kilojoules ou kilocalories) et des nutriments.",
+          "Il faut varier : fruits et légumes, féculents, produits laitiers, protéines, et limiter le sucre et le gras.",
+          "Boire de l'EAU régulièrement est indispensable : c'est la seule boisson vraiment nécessaire.",
+          "Une mauvaise alimentation (trop grasse, trop sucrée) peut nuire à la santé à long terme."
+        ],
+        "questions": [
+          {
+            "q": "Une alimentation équilibrée doit être…",
+            "choix": [
+              "toujours identique",
+              "variée et en bonnes quantités",
+              "uniquement sucrée",
+              "sans eau"
+            ],
+            "bonne": 1,
+            "explication": "Il faut manger varié, en quantités adaptées."
+          },
+          {
+            "q": "Quelle boisson est vraiment indispensable au corps ?",
+            "choix": [
+              "le soda",
+              "le jus",
+              "l'eau",
+              "le sirop"
+            ],
+            "bonne": 2,
+            "explication": "L'eau est la seule boisson réellement nécessaire."
+          },
+          {
+            "q": "Que doit-on limiter pour rester en bonne santé ?",
+            "choix": [
+              "les légumes",
+              "le sucre et le gras en excès",
+              "l'eau",
+              "les fruits"
+            ],
+            "bonne": 1,
+            "explication": "On limite le sucre et le gras en excès."
+          },
+          {
+            "q": "Les aliments apportent au corps…",
+            "choix": [
+              "de l'énergie et des nutriments",
+              "de l'électricité",
+              "de l'air",
+              "des muscles directement"
+            ],
+            "bonne": 0,
+            "explication": "Les aliments fournissent énergie et nutriments."
+          },
+          {
+            "q": "L'énergie apportée par les aliments se mesure en…",
+            "choix": [
+              "mètres",
+              "kilojoules (ou kilocalories)",
+              "litres",
+              "degrés"
+            ],
+            "bonne": 1,
+            "explication": "En kilojoules (kJ) ou kilocalories (kcal)."
+          },
+          {
+            "q": "Pour bien manger, il faut surtout…",
+            "choix": [
+              "manger un seul aliment",
+              "varier les aliments",
+              "sauter des repas",
+              "ne boire que du soda"
+            ],
+            "bonne": 1,
+            "explication": "La variété est la clé d'une alimentation équilibrée."
+          },
+          {
+            "q": "Manger trop gras et trop sucré peut…",
+            "choix": [
+              "améliorer la santé",
+              "nuire à la santé",
+              "rendre plus grand",
+              "n'avoir aucun effet"
+            ],
+            "bonne": 1,
+            "explication": "Cela peut nuire à la santé à long terme."
+          },
+          {
+            "type": "saisie",
+            "q": "Quelle est la seule boisson vraiment indispensable au corps ?",
+            "reponses": [
+              "eau",
+              "l'eau",
+              "de l'eau"
+            ],
+            "placeholder": "une boisson",
+            "explication": "C'est l'eau."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : une bonne alimentation doit être variée et …",
+            "reponses": [
+              "equilibree",
+              "équilibrée",
+              "equilibre",
+              "équilibré"
+            ],
+            "placeholder": "un mot",
+            "explication": "Elle doit être équilibrée."
+          },
+          {
+            "type": "saisie",
+            "q": "Les aliments apportent au corps des nutriments et de l'……",
+            "reponses": [
+              "energie",
+              "énergie",
+              "de l'energie",
+              "de l'énergie"
+            ],
+            "placeholder": "un mot",
+            "explication": "De l'énergie."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "histoire-geo",
+    "nom": "Histoire-Géo",
+    "icone": "🌍",
+    "couleur": "#E67E22",
+    "chapitres": [
+      {
+        "id": "moyen-age",
+        "titre": "La société au Moyen Âge",
+        "sous": "Seigneurs, paysans, féodalité",
+        "couleur": "#E67E22",
+        "fiche": [
+          "Au Moyen Âge, la société est dominée par les SEIGNEURS, qui possèdent des terres et un château fort.",
+          "Les PAYSANS travaillent la terre du seigneur et lui doivent des redevances (impôts, corvées).",
+          "Le CHEVALIER est un guerrier au service d'un seigneur ; il combat à cheval.",
+          "L'ÉGLISE (les prêtres, les moines) joue un rôle très important : religion, éducation, aide aux pauvres.",
+          "Ces liens entre seigneurs et vassaux forment la FÉODALITÉ (système de fidélité et de protection)."
+        ],
+        "questions": [
+          {
+            "q": "Qui possède les terres et un château fort au Moyen Âge ?",
+            "choix": [
+              "le paysan",
+              "le seigneur",
+              "le marchand",
+              "l'esclave"
+            ],
+            "bonne": 1,
+            "explication": "Le seigneur possède la terre et le château fort."
+          },
+          {
+            "q": "Qui travaille la terre du seigneur ?",
+            "choix": [
+              "les chevaliers",
+              "les paysans",
+              "les rois",
+              "les moines"
+            ],
+            "bonne": 1,
+            "explication": "Les paysans cultivent la terre et doivent des redevances au seigneur."
+          },
+          {
+            "q": "Un chevalier est…",
+            "choix": [
+              "un guerrier à cheval",
+              "un prêtre",
+              "un marchand",
+              "un roi"
+            ],
+            "bonne": 0,
+            "explication": "Le chevalier est un guerrier combattant à cheval, au service d'un seigneur."
+          },
+          {
+            "q": "Quelle institution joue un rôle religieux majeur au Moyen Âge ?",
+            "choix": [
+              "l'école publique",
+              "l'Église",
+              "la mairie",
+              "la banque"
+            ],
+            "bonne": 1,
+            "explication": "L'Église a un rôle central : religion, éducation, aide aux pauvres."
+          },
+          {
+            "q": "Le système de liens entre seigneurs et vassaux s'appelle…",
+            "choix": [
+              "la démocratie",
+              "la féodalité",
+              "la république",
+              "la mondialisation"
+            ],
+            "bonne": 1,
+            "explication": "C'est la féodalité."
+          },
+          {
+            "q": "Les paysans doivent au seigneur…",
+            "choix": [
+              "rien du tout",
+              "des redevances et des corvées",
+              "de l'or uniquement",
+              "des châteaux"
+            ],
+            "bonne": 1,
+            "explication": "Ils doivent des redevances (impôts) et des corvées (travail gratuit)."
+          },
+          {
+            "q": "Où habite le seigneur ?",
+            "choix": [
+              "dans une usine",
+              "dans un château fort",
+              "dans une cabane",
+              "à la ville moderne"
+            ],
+            "bonne": 1,
+            "explication": "Le seigneur habite un château fort."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le guerrier à cheval au service d'un seigneur ?",
+            "reponses": [
+              "chevalier",
+              "un chevalier",
+              "le chevalier"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le chevalier."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le système de liens seigneur/vassal au Moyen Âge ?",
+            "reponses": [
+              "feodalite",
+              "féodalité",
+              "la feodalite",
+              "la féodalité"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la féodalité."
+          },
+          {
+            "type": "saisie",
+            "q": "Qui cultive la terre du seigneur et lui doit des redevances ?",
+            "reponses": [
+              "paysan",
+              "paysans",
+              "les paysans",
+              "le paysan"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ce sont les paysans."
+          }
+        ]
+      },
+      {
+        "id": "renaissance",
+        "titre": "La Renaissance",
+        "sous": "Arts, humanisme, découvertes",
+        "couleur": "#F1C40F",
+        "fiche": [
+          "La RENAISSANCE (XVe–XVIe siècle) est une période de renouveau des arts et des sciences en Europe.",
+          "Les artistes s'inspirent de l'Antiquité (Grèce, Rome). Léonard de Vinci est l'un des plus célèbres.",
+          "L'HUMANISME place l'être humain et la connaissance au centre : les savants étudient, observent, questionnent.",
+          "L'imprimerie (Gutenberg, vers 1450) permet de diffuser les livres et les idées beaucoup plus vite.",
+          "En 1492, Christophe Colomb atteint l'Amérique : c'est le début des grandes découvertes."
+        ],
+        "questions": [
+          {
+            "q": "À quels siècles correspond la Renaissance ?",
+            "choix": [
+              "XVe–XVIe siècle",
+              "XXe siècle",
+              "IXe siècle",
+              "Antiquité"
+            ],
+            "bonne": 0,
+            "explication": "La Renaissance couvre les XVe et XVIe siècles."
+          },
+          {
+            "q": "Quel artiste célèbre a peint la Joconde ?",
+            "choix": [
+              "Napoléon",
+              "Léonard de Vinci",
+              "Jules César",
+              "Gutenberg"
+            ],
+            "bonne": 1,
+            "explication": "Léonard de Vinci, grand artiste de la Renaissance."
+          },
+          {
+            "q": "Le mouvement qui place l'humain et le savoir au centre s'appelle…",
+            "choix": [
+              "la féodalité",
+              "l'humanisme",
+              "la mondialisation",
+              "la colonisation"
+            ],
+            "bonne": 1,
+            "explication": "C'est l'humanisme."
+          },
+          {
+            "q": "Quelle invention diffuse les livres plus vite vers 1450 ?",
+            "choix": [
+              "l'ordinateur",
+              "l'imprimerie",
+              "le téléphone",
+              "la vapeur"
+            ],
+            "bonne": 1,
+            "explication": "L'imprimerie de Gutenberg permet de diffuser les livres."
+          },
+          {
+            "q": "En 1492, qui atteint l'Amérique ?",
+            "choix": [
+              "Christophe Colomb",
+              "Léonard de Vinci",
+              "Louis XVI",
+              "Charlemagne"
+            ],
+            "bonne": 0,
+            "explication": "Christophe Colomb atteint l'Amérique en 1492."
+          },
+          {
+            "q": "Les artistes de la Renaissance s'inspirent surtout…",
+            "choix": [
+              "de l'Antiquité",
+              "du futur",
+              "de rien",
+              "des usines"
+            ],
+            "bonne": 0,
+            "explication": "Ils s'inspirent de l'Antiquité gréco-romaine."
+          },
+          {
+            "q": "La Renaissance est une période de renouveau…",
+            "choix": [
+              "des guerres seulement",
+              "des arts et des sciences",
+              "de la féodalité",
+              "de l'agriculture uniquement"
+            ],
+            "bonne": 1,
+            "explication": "Renouveau des arts et des sciences."
+          },
+          {
+            "type": "saisie",
+            "q": "En quelle année Christophe Colomb atteint-il l'Amérique ? (4 chiffres)",
+            "reponses": [
+              "1492"
+            ],
+            "placeholder": "une année",
+            "explication": "En 1492."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle le mouvement qui met l'humain et le savoir au centre ?",
+            "reponses": [
+              "humanisme",
+              "l'humanisme"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est l'humanisme."
+          },
+          {
+            "type": "saisie",
+            "q": "Quelle invention de Gutenberg diffuse les livres vers 1450 ?",
+            "reponses": [
+              "imprimerie",
+              "l'imprimerie"
+            ],
+            "placeholder": "un mot",
+            "explication": "L'imprimerie."
+          }
+        ]
+      },
+      {
+        "id": "ressources",
+        "titre": "Ressources et population",
+        "sous": "Géographie : eau, énergie, habitants",
+        "couleur": "#16A085",
+        "fiche": [
+          "La population mondiale augmente : nous sommes plus de 8 milliards d'humains sur Terre.",
+          "Les humains ont besoin de RESSOURCES : eau, nourriture, énergie. Elles ne sont pas réparties également.",
+          "L'EAU DOUCE est une ressource précieuse et limitée : il faut l'économiser et éviter de la polluer.",
+          "Les ÉNERGIES FOSSILES (pétrole, charbon, gaz) s'épuisent et polluent ; on développe les énergies renouvelables (soleil, vent).",
+          "Le DÉVELOPPEMENT DURABLE cherche à répondre aux besoins actuels sans épuiser les ressources pour l'avenir."
+        ],
+        "questions": [
+          {
+            "q": "Combien d'humains vivent environ sur Terre aujourd'hui ?",
+            "choix": [
+              "1 milliard",
+              "plus de 8 milliards",
+              "100 millions",
+              "500 millions"
+            ],
+            "bonne": 1,
+            "explication": "La population mondiale dépasse 8 milliards d'habitants."
+          },
+          {
+            "q": "Quelle ressource est précieuse, limitée et à économiser ?",
+            "choix": [
+              "l'eau douce",
+              "le sable",
+              "l'air pollué",
+              "le plastique"
+            ],
+            "bonne": 0,
+            "explication": "L'eau douce est une ressource limitée et précieuse."
+          },
+          {
+            "q": "Lesquelles sont des énergies fossiles ?",
+            "choix": [
+              "soleil et vent",
+              "pétrole, charbon, gaz",
+              "eau et air",
+              "bois et papier"
+            ],
+            "bonne": 1,
+            "explication": "Le pétrole, le charbon et le gaz sont des énergies fossiles."
+          },
+          {
+            "q": "Lesquelles sont des énergies renouvelables ?",
+            "choix": [
+              "le solaire et l'éolien",
+              "le pétrole",
+              "le charbon",
+              "le gaz"
+            ],
+            "bonne": 0,
+            "explication": "Le solaire (soleil) et l'éolien (vent) sont renouvelables."
+          },
+          {
+            "q": "Le développement durable cherche à…",
+            "choix": [
+              "épuiser les ressources vite",
+              "répondre aux besoins sans épuiser l'avenir",
+              "polluer davantage",
+              "arrêter tout progrès"
+            ],
+            "bonne": 1,
+            "explication": "Il répond aux besoins actuels sans compromettre l'avenir."
+          },
+          {
+            "q": "Les ressources dans le monde sont…",
+            "choix": [
+              "réparties également partout",
+              "réparties de façon inégale",
+              "illimitées",
+              "inutiles"
+            ],
+            "bonne": 1,
+            "explication": "Les ressources sont réparties de façon inégale sur la planète."
+          },
+          {
+            "q": "Que deviennent les énergies fossiles à force d'être utilisées ?",
+            "choix": [
+              "elles se multiplient",
+              "elles s'épuisent",
+              "elles se nettoient",
+              "elles gèlent"
+            ],
+            "bonne": 1,
+            "explication": "Elles s'épuisent : ce sont des ressources non renouvelables."
+          },
+          {
+            "type": "saisie",
+            "q": "Quelle ressource liquide, précieuse et limitée, faut-il économiser ? (l'eau ……)",
+            "reponses": [
+              "douce",
+              "eau douce",
+              "l'eau douce"
+            ],
+            "placeholder": "un mot",
+            "explication": "L'eau douce."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : le soleil et le vent sont des énergies … (contraire de fossiles).",
+            "reponses": [
+              "renouvelables",
+              "renouvelable"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ce sont des énergies renouvelables."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un développement qui préserve les ressources pour l'avenir ? (développement ……)",
+            "reponses": [
+              "durable",
+              "developpement durable",
+              "développement durable"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le développement durable."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "francais",
+    "nom": "Français",
+    "icone": "📖",
+    "couleur": "#8E44AD",
+    "chapitres": [
+      {
+        "id": "synonymes-5e",
+        "titre": "Synonymes et antonymes",
+        "sous": "Sens proche, sens contraire",
+        "couleur": "#8E44AD",
+        "fiche": [
+          "Un SYNONYME est un mot de sens proche d'un autre. Ex : content ≈ heureux.",
+          "Un ANTONYME (ou contraire) est un mot de sens opposé. Ex : grand ↔ petit.",
+          "Utiliser des synonymes évite les répétitions dans un texte.",
+          "Un même mot peut avoir plusieurs synonymes selon le contexte.",
+          "Certains antonymes se forment avec un préfixe : possible ↔ impossible."
+        ],
+        "questions": [
+          {
+            "q": "Un synonyme est un mot de sens…",
+            "choix": [
+              "contraire",
+              "proche",
+              "amusant",
+              "long"
+            ],
+            "bonne": 1,
+            "explication": "Un synonyme a un sens proche d'un autre mot."
+          },
+          {
+            "q": "Quel mot est synonyme de « rapide » ?",
+            "choix": [
+              "lent",
+              "vif",
+              "lourd",
+              "calme"
+            ],
+            "bonne": 1,
+            "explication": "« Vif » a un sens proche de « rapide »."
+          },
+          {
+            "q": "Quel est le contraire de « chaud » ?",
+            "choix": [
+              "brûlant",
+              "froid",
+              "tiède",
+              "doux"
+            ],
+            "bonne": 1,
+            "explication": "Le contraire de « chaud » est « froid »."
+          },
+          {
+            "q": "Quel mot est synonyme de « triste » ?",
+            "choix": [
+              "joyeux",
+              "malheureux",
+              "rapide",
+              "grand"
+            ],
+            "bonne": 1,
+            "explication": "« Malheureux » est synonyme de « triste »."
+          },
+          {
+            "q": "Quel est l'antonyme de « ouvert » ?",
+            "choix": [
+              "fermé",
+              "large",
+              "grand",
+              "clair"
+            ],
+            "bonne": 0,
+            "explication": "Le contraire d'« ouvert » est « fermé »."
+          },
+          {
+            "q": "Quel mot est synonyme de « beau » ?",
+            "choix": [
+              "laid",
+              "joli",
+              "vieux",
+              "petit"
+            ],
+            "bonne": 1,
+            "explication": "« Joli » est synonyme de « beau »."
+          },
+          {
+            "q": "Quel est le contraire de « monter » ?",
+            "choix": [
+              "grimper",
+              "descendre",
+              "sauter",
+              "courir"
+            ],
+            "bonne": 1,
+            "explication": "Le contraire de « monter » est « descendre »."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un mot de sens CONTRAIRE ?",
+            "reponses": [
+              "antonyme",
+              "un antonyme",
+              "contraire"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un antonyme (ou un contraire)."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un mot de sens PROCHE ?",
+            "reponses": [
+              "synonyme",
+              "un synonyme"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un synonyme."
+          },
+          {
+            "type": "saisie",
+            "q": "Donne le contraire de « grand » (un mot).",
+            "reponses": [
+              "petit"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le contraire de « grand » est « petit »."
+          }
+        ]
+      },
+      {
+        "id": "propre-figure-5e",
+        "titre": "Sens propre et sens figuré",
+        "sous": "Sens réel et sens imagé",
+        "couleur": "#C0392B",
+        "fiche": [
+          "Le SENS PROPRE est le sens premier, concret et réel d'un mot.",
+          "Le SENS FIGURÉ est un sens imagé, qui ne se comprend pas au premier degré.",
+          "Ex : « une montagne de devoirs » = beaucoup de devoirs (sens figuré).",
+          "Beaucoup d'expressions utilisent le sens figuré : « avoir la tête dans les nuages » = être distrait.",
+          "Le contexte de la phrase aide à savoir si le sens est propre ou figuré."
+        ],
+        "questions": [
+          {
+            "q": "Le sens propre d'un mot est son sens…",
+            "choix": [
+              "imagé",
+              "premier et concret",
+              "drôle",
+              "poétique"
+            ],
+            "bonne": 1,
+            "explication": "Le sens propre est le sens premier, réel et concret."
+          },
+          {
+            "q": "Le sens figuré est un sens…",
+            "choix": [
+              "concret",
+              "imagé",
+              "faux",
+              "ancien"
+            ],
+            "bonne": 1,
+            "explication": "Le sens figuré est imagé, il ne se prend pas au pied de la lettre."
+          },
+          {
+            "q": "Dans « une montagne de devoirs », « montagne » est au sens…",
+            "choix": [
+              "propre",
+              "figuré",
+              "contraire",
+              "familier"
+            ],
+            "bonne": 1,
+            "explication": "Il n'y a pas de vraie montagne : sens figuré (= beaucoup)."
+          },
+          {
+            "q": "« Avoir la tête dans les nuages » signifie…",
+            "choix": [
+              "voler en avion",
+              "être distrait, rêveur",
+              "avoir mal à la tête",
+              "être grand"
+            ],
+            "bonne": 1,
+            "explication": "Expression au sens figuré : être distrait, rêveur."
+          },
+          {
+            "q": "Dans « Il escalade la montagne », « montagne » est au sens…",
+            "choix": [
+              "propre",
+              "figuré",
+              "faux",
+              "poétique"
+            ],
+            "bonne": 0,
+            "explication": "C'est une vraie montagne : sens propre."
+          },
+          {
+            "q": "« Dévorer un livre » signifie…",
+            "choix": [
+              "manger le livre",
+              "le lire avec passion",
+              "déchirer le livre",
+              "cacher le livre"
+            ],
+            "bonne": 1,
+            "explication": "Sens figuré : lire avec avidité."
+          },
+          {
+            "q": "Le sens figuré rend un texte plus…",
+            "choix": [
+              "ennuyeux",
+              "expressif et imagé",
+              "court",
+              "faux"
+            ],
+            "bonne": 1,
+            "explication": "Le sens figuré rend le texte plus expressif et imagé."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le sens PREMIER et concret d'un mot ? (le sens ……)",
+            "reponses": [
+              "propre",
+              "sens propre",
+              "le sens propre"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le sens propre."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le sens IMAGÉ d'un mot ? (le sens ……)",
+            "reponses": [
+              "figure",
+              "figuré",
+              "sens figure",
+              "sens figuré",
+              "le sens figuré"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le sens figuré."
+          },
+          {
+            "type": "saisie",
+            "q": "« Tomber dans les pommes » veut dire s'……",
+            "reponses": [
+              "evanouir",
+              "évanouir",
+              "s'evanouir",
+              "s'évanouir"
+            ],
+            "placeholder": "un mot",
+            "explication": "Cela signifie s'évanouir (sens figuré)."
+          }
+        ]
+      },
+      {
+        "id": "champ-lexical",
+        "titre": "Le champ lexical",
+        "sous": "Mots d'un même thème",
+        "couleur": "#2980B9",
+        "fiche": [
+          "Un CHAMP LEXICAL est l'ensemble des mots qui se rapportent à un même thème.",
+          "Ex : le champ lexical de la MER : vague, océan, plage, sable, bateau, marée.",
+          "Repérer un champ lexical aide à comprendre le thème d'un texte.",
+          "Les mots d'un champ lexical peuvent être des noms, des verbes ou des adjectifs.",
+          "Ex : champ lexical de la PEUR : effrayé, trembler, angoisse, terreur, frisson."
+        ],
+        "questions": [
+          {
+            "q": "Un champ lexical, c'est un ensemble de mots…",
+            "choix": [
+              "de même longueur",
+              "sur un même thème",
+              "de même couleur",
+              "sans rapport"
+            ],
+            "bonne": 1,
+            "explication": "Ce sont des mots qui se rapportent à un même thème."
+          },
+          {
+            "q": "Quel mot appartient au champ lexical de la mer ?",
+            "choix": [
+              "vague",
+              "montagne",
+              "voiture",
+              "école"
+            ],
+            "bonne": 0,
+            "explication": "« Vague » se rapporte à la mer."
+          },
+          {
+            "q": "Quel mot NE fait PAS partie du champ lexical de l'école ?",
+            "choix": [
+              "cartable",
+              "cahier",
+              "professeur",
+              "océan"
+            ],
+            "bonne": 3,
+            "explication": "« Océan » n'a pas de rapport avec l'école."
+          },
+          {
+            "q": "Quel mot appartient au champ lexical de la peur ?",
+            "choix": [
+              "trembler",
+              "sourire",
+              "chanter",
+              "manger"
+            ],
+            "bonne": 0,
+            "explication": "« Trembler » évoque la peur."
+          },
+          {
+            "q": "Repérer un champ lexical aide à trouver…",
+            "choix": [
+              "le thème d'un texte",
+              "la date",
+              "le prix",
+              "le poids"
+            ],
+            "bonne": 0,
+            "explication": "Il révèle le thème dominant d'un texte."
+          },
+          {
+            "q": "Les mots d'un champ lexical peuvent être…",
+            "choix": [
+              "seulement des noms",
+              "noms, verbes ou adjectifs",
+              "seulement des chiffres",
+              "des dessins"
+            ],
+            "bonne": 1,
+            "explication": "Ce sont des noms, des verbes ou des adjectifs."
+          },
+          {
+            "q": "Quel mot appartient au champ lexical de l'hiver ?",
+            "choix": [
+              "neige",
+              "plage",
+              "soleil brûlant",
+              "melon"
+            ],
+            "bonne": 0,
+            "explication": "« Neige » évoque l'hiver."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on l'ensemble des mots qui parlent d'un même thème ? (champ ……)",
+            "reponses": [
+              "lexical",
+              "champ lexical",
+              "le champ lexical"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le champ lexical."
+          },
+          {
+            "type": "saisie",
+            "q": "« Vague, plage, océan, bateau » forment le champ lexical de la ……",
+            "reponses": [
+              "mer",
+              "la mer"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le champ lexical de la mer."
+          },
+          {
+            "type": "saisie",
+            "q": "« Trembler, terreur, angoisse » appartiennent au champ lexical de la ……",
+            "reponses": [
+              "peur",
+              "la peur"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le champ lexical de la peur."
+          }
+        ]
+      }
+    ]
+  }
+]

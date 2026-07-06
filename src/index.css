@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f5fb;
+  overscroll-behavior-y: none;
+}
+
+#root {
+  /* Gère l'encoche et la barre du bas sur iPhone/Android */
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+/* Évite la sélection de texte intempestive sur mobile */
+h1,
+h2,
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
