@@ -1,12 +1,13 @@
-# Labo 5ᵉ — Réviser
+# Labo — Réviser (CM2 & 5ᵉ)
 
-Application de révision et d'entraînement niveau 5ème (cycle 4), multi-matières.
+Application de révision et d'entraînement pour le CM2 et la 5ème, multi-matières.
 React + Vite, installable sur mobile (PWA), progression sauvegardée sur l'appareil.
 
 ## Contenu
 
-- 5 matières : Physique-Chimie, Mathématiques, SVT, Histoire-Géo, Français
-- 15 chapitres au total, 150 exercices (programme officiel de 5ème)
+- **2 niveaux** : CM2 et 5ᵉ, choisis au démarrage (sélecteur), avec progression séparée
+- 5 matières par niveau : Physique-Chimie, Mathématiques, SVT, Histoire-Géo, Français
+- 30 chapitres au total (15 par niveau), ~300 exercices (programmes officiels)
 - Fiche de révision + quiz par chapitre (QCM et exercices à compléter)
 - Points, bonus de série, médailles (Or / Argent / Bronze)
 - **Défi du jour** : une matière tirée chaque jour, objectif de 100 points à atteindre (change à minuit)

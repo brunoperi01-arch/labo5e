@@ -1,13 +1,21 @@
 import React, { useState, useMemo, useEffect } from "react";
-import MATIERES from "./questions.json";
+import MAT_CM2 from "./questions-cm2.json";
+import MAT_5E from "./questions-5e.json";
+
+// ── Niveaux disponibles ────────────────────────────────────────────────
+const NIVEAUX = [
+  { id: "cm2", nom: "CM2", sousTitre: "Primaire", emoji: "📘", couleur: "#00B894", matieres: MAT_CM2 },
+  { id: "5eme", nom: "5ᵉ", sousTitre: "Collège", emoji: "📗", couleur: "#6C5CE7", matieres: MAT_5E },
+];
+const NIVEAU_KEY = "labo_niveau_choisi";
 
 // ── Persistance locale (sur l'appareil, aucun serveur) ─────────────────
-const STORAGE_KEY = "labo5e_progression_v1";
+// Progression séparée par niveau pour ne pas mélanger CM2 et 5ᵉ
 const RANG_NIVEAU = { Apprenti: 1, Bronze: 2, Argent: 3, Or: 4 };
 
-function chargerProgression() {
+function chargerProgression(niveauId) {
   try {
-    const brut = localStorage.getItem(STORAGE_KEY);
+    const brut = localStorage.getItem(`labo_prog_${niveauId}`);
     if (!brut) return { pointsTotaux: 0, badges: {} };
     const data = JSON.parse(brut);
     return {
@@ -19,16 +27,15 @@ function chargerProgression() {
   }
 }
 
-function sauverProgression(progression) {
+function sauverProgression(niveauId, progression) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(progression));
+    localStorage.setItem(`labo_prog_${niveauId}`, JSON.stringify(progression));
   } catch {
     /* stockage indisponible : on continue sans planter */
   }
 }
 
 // ── Défi du jour ────────────────────────────────────────────────────────
-const DEFI_KEY = "labo5e_defi_v1";
 const OBJECTIF_DEFI = 100; // points à gagner dans la matière du jour
 
 // Clé de date locale AAAA-MM-JJ (change à minuit, heure de l'appareil)
@@ -54,9 +61,9 @@ function matiereDuJour(matieres) {
   return matieres[idx];
 }
 
-function chargerDefi() {
+function chargerDefi(niveauId) {
   try {
-    const brut = localStorage.getItem(DEFI_KEY);
+    const brut = localStorage.getItem(`labo_defi_${niveauId}`);
     if (!brut) return { jour: null, points: 0, fait: false };
     const d = JSON.parse(brut);
     return { jour: d.jour || null, points: d.points || 0, fait: !!d.fait };
@@ -65,9 +72,9 @@ function chargerDefi() {
   }
 }
 
-function sauverDefi(defi) {
+function sauverDefi(niveauId, defi) {
   try {
-    localStorage.setItem(DEFI_KEY, JSON.stringify(defi));
+    localStorage.setItem(`labo_defi_${niveauId}`, JSON.stringify(defi));
   } catch {
     /* ignore */
   }
@@ -92,6 +99,17 @@ function saisieCorrecte(saisie, reponses) {
 
 // ── Composant principal ────────────────────────────────────────────────
 export default function App() {
+  // Niveau sélectionné (repris depuis localStorage si déjà choisi)
+  const [niveau, setNiveau] = useState(() => {
+    try {
+      const id = localStorage.getItem(NIVEAU_KEY);
+      return NIVEAUX.find((n) => n.id === id) || null;
+    } catch {
+      return null;
+    }
+  });
+  const MATIERES = niveau ? niveau.matieres : [];
+
   const [matiere, setMatiere] = useState(null);
   const [chapitre, setChapitre] = useState(null);
   const [mode, setMode] = useState(null); // "revision" | "quiz"
@@ -104,12 +122,39 @@ export default function App() {
   const [streak, setStreak] = useState(0);
   const [dernierGain, setDernierGain] = useState(null); // {pts, bonus}
   const [fini, setFini] = useState(false);
-  const [progression, setProgression] = useState(chargerProgression);
+  const [progression, setProgression] = useState(() =>
+    chargerProgression(niveau ? niveau.id : "cm2")
+  );
   const [enregistre, setEnregistre] = useState(false);
-  const [defi, setDefi] = useState(chargerDefi);
+  const [defi, setDefi] = useState(() => chargerDefi(niveau ? niveau.id : "cm2"));
 
-  // Matière tirée pour aujourd'hui (stable sur la journée)
-  const matiereJour = useMemo(() => matiereDuJour(MATIERES), []);
+  // Choisir / changer de niveau : recharge la progression et le défi de ce niveau
+  const choisirNiveau = (n) => {
+    try {
+      localStorage.setItem(NIVEAU_KEY, n.id);
+    } catch {
+      /* ignore */
+    }
+    setNiveau(n);
+    setProgression(chargerProgression(n.id));
+    setDefi(chargerDefi(n.id));
+    setMatiere(null);
+    setChapitre(null);
+    setMode(null);
+  };
+
+  const changerNiveau = () => {
+    setNiveau(null);
+    setMatiere(null);
+    setChapitre(null);
+    setMode(null);
+  };
+
+  // Matière tirée pour aujourd'hui (stable sur la journée, selon le niveau)
+  const matiereJour = useMemo(
+    () => (niveau ? matiereDuJour(niveau.matieres) : null),
+    [niveau]
+  );
   const jour = jourAujourdhui();
   // Points du défi valables uniquement pour aujourd'hui
   const defiPoints = defi.jour === jour ? defi.points : 0;
@@ -230,12 +275,12 @@ export default function App() {
         pointsTotaux: prev.pointsTotaux + points,
         badges,
       };
-      sauverProgression(maj);
+      sauverProgression(niveau.id, maj);
       return maj;
     });
 
     // Défi du jour : cumuler les points si le quiz est dans la matière du jour
-    if (matiere.id === matiereJour.id && points > 0) {
+    if (matiereJour && matiere.id === matiereJour.id && points > 0) {
       setDefi((prev) => {
         const base = prev.jour === jour ? prev.points : 0;
         const dejaFait = prev.jour === jour && prev.fait;
@@ -245,13 +290,13 @@ export default function App() {
           points: nouveauxPoints,
           fait: dejaFait || nouveauxPoints >= OBJECTIF_DEFI,
         };
-        sauverDefi(maj);
+        sauverDefi(niveau.id, maj);
         return maj;
       });
     }
 
     setEnregistre(true);
-  }, [fini, chap, matiere, enregistre, points, recompense, matiereJour, jour]);
+  }, [fini, chap, matiere, enregistre, points, recompense, matiereJour, jour, niveau]);
 
   const nbBadges = Object.keys(progression.badges).length;
   const nbBadgesOr = Object.values(progression.badges).filter(
@@ -269,7 +314,7 @@ export default function App() {
     ) {
       const vide = { pointsTotaux: 0, badges: {} };
       setProgression(vide);
-      sauverProgression(vide);
+      sauverProgression(niveau.id, vide);
     }
   };
 
@@ -279,18 +324,57 @@ export default function App() {
       <div style={S.wrap}>
         <header style={S.header}>
           <div style={S.logoRow}>
-            <span style={S.logoMark}>{matiere ? matiere.icone : "🎓"}</span>
+            <span style={S.logoMark}>
+              {matiere ? matiere.icone : niveau ? niveau.emoji : "🎓"}
+            </span>
             <div>
-              <h1 style={S.h1}>Labo 5ᵉ</h1>
+              <h1 style={S.h1}>Labo {niveau ? niveau.nom : ""}</h1>
               <p style={S.tagline}>
-                {matiere ? matiere.nom : "Toutes les matières"} · réviser & s'entraîner
+                {matiere
+                  ? matiere.nom
+                  : niveau
+                  ? "Réviser & s'entraîner"
+                  : "Choisis ta classe"}
               </p>
             </div>
+            {niveau && !matiere && (
+              <button onClick={changerNiveau} style={S.changeNiveau}>
+                {niveau.nom} ⇄
+              </button>
+            )}
           </div>
         </header>
 
+        {/* ÉCRAN 0 — CHOIX DU NIVEAU */}
+        {!niveau && (
+          <main>
+            <p style={S.intro}>
+              Choisis ta <strong>classe</strong> pour commencer. Chaque classe a
+              ses matières, ses quiz et sa progression.
+            </p>
+            <div className="grid" style={S.grid}>
+              {NIVEAUX.map((n) => (
+                <button
+                  key={n.id}
+                  className="card"
+                  style={S.card}
+                  onClick={() => choisirNiveau(n)}
+                >
+                  <span style={{ ...S.cardBar, background: n.couleur }} />
+                  <span style={S.matiereIcone}>{n.emoji}</span>
+                  <span style={S.cardTitre}>{n.nom}</span>
+                  <span style={S.cardSous}>{n.sousTitre}</span>
+                  <span style={S.cardMeta}>
+                    {n.matieres.length} matières →
+                  </span>
+                </button>
+              ))}
+            </div>
+          </main>
+        )}
+
         {/* ÉCRAN 1 — CHOIX DE LA MATIÈRE */}
-        {!matiere && (
+        {niveau && !matiere && (
           <main>
             {/* Bandeau de progression globale */}
             <div style={S.progHero}>
@@ -654,6 +738,17 @@ const S = {
   wrap: { maxWidth: 680, margin: "0 auto" },
   header: { padding: "12px 0 24px" },
   logoRow: { display: "flex", alignItems: "center", gap: 14 },
+  changeNiveau: {
+    marginLeft: "auto",
+    background: "#fff",
+    border: "2px solid #E4E7F2",
+    borderRadius: 20,
+    padding: "6px 14px",
+    fontSize: 13,
+    fontWeight: 800,
+    color: "#2D3436",
+    cursor: "pointer",
+  },
   logoMark: {
     fontSize: 34,
     width: 56,

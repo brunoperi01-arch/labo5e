@@ -1,6 +1,6 @@
-# Modifier les exercices — `src/questions.json`
+# Modifier les exercices
 
-Tout le contenu (matières, chapitres, fiches, questions) est dans `src/questions.json`.
+Le contenu est réparti en deux fichiers : `src/questions-cm2.json` (CM2) et `src/questions-5e.json` (5ᵉ). Édite celui du niveau voulu.
 Tu peux l'éditer sans toucher au code React. Après modif : `git push` (Vercel rebuild) ou `npm run build`.
 
 ## Structure : Matière → Chapitres → Questions
@@ -76,7 +76,7 @@ L'accueil et les compteurs s'adaptent automatiquement.
 Une virgule en trop ou manquante casse tout. Pour tester :
 
 ```bash
-node -e "require('./src/questions.json'); console.log('JSON OK')"
+node -e "require('./src/questions-cm2.json'); require('./src/questions-5e.json'); console.log('JSON OK')"
 ```
 
 Si erreur → le message indique la ligne. Pas de virgule après le dernier élément d'une liste.

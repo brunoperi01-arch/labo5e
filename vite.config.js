@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["favicon.svg", "apple-touch-icon.png"],
       manifest: {
-        name: "Labo 5ᵉ — Réviser",
-        short_name: "Labo 5ᵉ",
+        name: "Labo — Réviser (CM2 & 5ᵉ)",
+        short_name: "Labo",
         description: "Réviser et s'entraîner en 5ème : 5 matières, quiz et exercices.",
         theme_color: "#6C5CE7",
         background_color: "#F4F5FB",

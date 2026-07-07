@@ -1,0 +1,1871 @@
+[
+  {
+    "id": "maths",
+    "nom": "Mathématiques",
+    "icone": "➗",
+    "couleur": "#0984E3",
+    "chapitres": [
+      {
+        "id": "grands-nombres",
+        "titre": "Les grands nombres",
+        "sous": "Lire et écrire jusqu'au million",
+        "couleur": "#0984E3",
+        "fiche": [
+          "On regroupe les chiffres par 3 (classes) : unités, mille, million. Ex : 1 234 567.",
+          "1 000 = mille, 1 000 000 = un million (6 zéros).",
+          "Le chiffre des dizaines n'est pas le nombre de dizaines : dans 342, le chiffre des dizaines est 4, mais le nombre de dizaines est 34.",
+          "Pour comparer deux nombres, on regarde d'abord le nombre de chiffres, puis les chiffres de gauche à droite.",
+          "Ranger dans l'ordre CROISSANT = du plus petit au plus grand ; DÉCROISSANT = du plus grand au plus petit."
+        ],
+        "questions": [
+          {
+            "q": "Combien de zéros dans un million ?",
+            "choix": [
+              "4",
+              "5",
+              "6",
+              "3"
+            ],
+            "bonne": 2,
+            "explication": "Un million s'écrit 1 000 000 : 6 zéros."
+          },
+          {
+            "q": "Quel nombre est le plus grand ?",
+            "choix": [
+              "9 999",
+              "10 001",
+              "9 990",
+              "10 000"
+            ],
+            "bonne": 1,
+            "explication": "10 001 est le plus grand (5 chiffres, et le plus élevé)."
+          },
+          {
+            "q": "Dans 4 572, quel est le chiffre des centaines ?",
+            "choix": [
+              "4",
+              "5",
+              "7",
+              "2"
+            ],
+            "bonne": 1,
+            "explication": "4 (milliers) 5 (centaines) 7 (dizaines) 2 (unités). Le chiffre des centaines est 5."
+          },
+          {
+            "q": "Comment s'écrit « trois mille deux cents » en chiffres ?",
+            "choix": [
+              "3 200",
+              "32 000",
+              "3 020",
+              "300 200"
+            ],
+            "bonne": 0,
+            "explication": "Trois mille deux cents = 3 200."
+          },
+          {
+            "q": "Quel nombre vient juste après 5 999 ?",
+            "choix": [
+              "5 998",
+              "6 000",
+              "60 000",
+              "5 9910"
+            ],
+            "bonne": 1,
+            "explication": "5 999 + 1 = 6 000."
+          },
+          {
+            "q": "Ranger 45, 405, 54 dans l'ordre croissant donne…",
+            "choix": [
+              "45, 54, 405",
+              "405, 54, 45",
+              "54, 45, 405",
+              "45, 405, 54"
+            ],
+            "bonne": 0,
+            "explication": "Du plus petit au plus grand : 45, 54, 405."
+          },
+          {
+            "type": "saisie",
+            "q": "Écris en chiffres : « dix mille ».",
+            "reponses": [
+              "10000",
+              "10 000"
+            ],
+            "placeholder": "un nombre",
+            "explication": "Dix mille = 10 000."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel nombre vient juste avant 1 000 ?",
+            "reponses": [
+              "999"
+            ],
+            "placeholder": "un nombre",
+            "explication": "1 000 − 1 = 999."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien y a-t-il de zéros dans « mille » ?",
+            "reponses": [
+              "3",
+              "trois"
+            ],
+            "placeholder": "un nombre",
+            "explication": "Mille = 1 000 : 3 zéros."
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "titre": "Les opérations",
+        "sous": "Addition, multiplication, division",
+        "couleur": "#00CEC9",
+        "fiche": [
+          "L'ADDITION (+) rassemble, la SOUSTRACTION (−) retire, la MULTIPLICATION (×) répète, la DIVISION (÷) partage.",
+          "Dans une multiplication, les nombres multipliés sont les FACTEURS, le résultat est le PRODUIT.",
+          "Dans une division, on partage le DIVIDENDE par le DIVISEUR ; le résultat est le QUOTIENT.",
+          "On effectue d'abord les × et ÷, puis les + et −. Ex : 2 + 3 × 4 = 2 + 12 = 14.",
+          "Table utile : 7 × 8 = 56, 6 × 9 = 54, 8 × 8 = 64."
+        ],
+        "questions": [
+          {
+            "q": "Combien font 7 × 8 ?",
+            "choix": [
+              "54",
+              "56",
+              "64",
+              "48"
+            ],
+            "bonne": 1,
+            "explication": "7 × 8 = 56."
+          },
+          {
+            "q": "Combien font 12 + 15 ?",
+            "choix": [
+              "25",
+              "27",
+              "37",
+              "17"
+            ],
+            "bonne": 1,
+            "explication": "12 + 15 = 27."
+          },
+          {
+            "q": "Combien font 100 − 37 ?",
+            "choix": [
+              "73",
+              "63",
+              "67",
+              "77"
+            ],
+            "bonne": 1,
+            "explication": "100 − 37 = 63."
+          },
+          {
+            "q": "Combien font 6 × 9 ?",
+            "choix": [
+              "54",
+              "56",
+              "63",
+              "45"
+            ],
+            "bonne": 0,
+            "explication": "6 × 9 = 54."
+          },
+          {
+            "q": "Combien font 2 + 3 × 4 ?",
+            "choix": [
+              "20",
+              "14",
+              "24",
+              "9"
+            ],
+            "bonne": 1,
+            "explication": "La multiplication d'abord : 3×4=12, puis 2+12=14."
+          },
+          {
+            "q": "Le résultat d'une division s'appelle…",
+            "choix": [
+              "le produit",
+              "le quotient",
+              "la somme",
+              "la différence"
+            ],
+            "bonne": 1,
+            "explication": "Le résultat d'une division est le quotient."
+          },
+          {
+            "q": "Combien font 48 ÷ 6 ?",
+            "choix": [
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "bonne": 2,
+            "explication": "48 ÷ 6 = 8."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien font 9 × 9 ? Écris le résultat.",
+            "reponses": [
+              "81"
+            ],
+            "placeholder": "un nombre",
+            "explication": "9 × 9 = 81."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien font 250 + 250 ? Écris le résultat.",
+            "reponses": [
+              "500"
+            ],
+            "placeholder": "un nombre",
+            "explication": "250 + 250 = 500."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien font 56 ÷ 7 ? Écris le résultat.",
+            "reponses": [
+              "8"
+            ],
+            "placeholder": "un nombre",
+            "explication": "56 ÷ 7 = 8."
+          }
+        ]
+      },
+      {
+        "id": "mesures",
+        "titre": "Mesures et conversions",
+        "sous": "Longueurs, masses, durées",
+        "couleur": "#6C5CE7",
+        "fiche": [
+          "Longueurs : 1 km = 1 000 m ; 1 m = 100 cm ; 1 cm = 10 mm.",
+          "Masses : 1 kg = 1 000 g ; 1 t (tonne) = 1 000 kg.",
+          "Contenances : 1 L = 100 cL = 1 000 mL.",
+          "Durées : 1 h = 60 min ; 1 min = 60 s ; 1 jour = 24 h.",
+          "PÉRIMÈTRE = tour d'une figure. Périmètre d'un carré = côté × 4. Périmètre d'un rectangle = (L + l) × 2."
+        ],
+        "questions": [
+          {
+            "q": "Combien de mètres dans 1 kilomètre ?",
+            "choix": [
+              "100",
+              "1 000",
+              "10",
+              "10 000"
+            ],
+            "bonne": 1,
+            "explication": "1 km = 1 000 m."
+          },
+          {
+            "q": "Combien de grammes dans 1 kilogramme ?",
+            "choix": [
+              "100",
+              "10",
+              "1 000",
+              "500"
+            ],
+            "bonne": 2,
+            "explication": "1 kg = 1 000 g."
+          },
+          {
+            "q": "Combien de minutes dans 1 heure ?",
+            "choix": [
+              "60",
+              "100",
+              "24",
+              "30"
+            ],
+            "bonne": 0,
+            "explication": "1 heure = 60 minutes."
+          },
+          {
+            "q": "Combien de centimètres dans 1 mètre ?",
+            "choix": [
+              "10",
+              "100",
+              "1 000",
+              "50"
+            ],
+            "bonne": 1,
+            "explication": "1 m = 100 cm."
+          },
+          {
+            "q": "Le périmètre d'un carré de côté 5 cm est…",
+            "choix": [
+              "10 cm",
+              "20 cm",
+              "25 cm",
+              "15 cm"
+            ],
+            "bonne": 1,
+            "explication": "Périmètre = 5 × 4 = 20 cm."
+          },
+          {
+            "q": "Combien d'heures dans une journée ?",
+            "choix": [
+              "12",
+              "24",
+              "60",
+              "48"
+            ],
+            "bonne": 1,
+            "explication": "1 jour = 24 heures."
+          },
+          {
+            "q": "Combien de millilitres dans 1 litre ?",
+            "choix": [
+              "10",
+              "100",
+              "1 000",
+              "500"
+            ],
+            "bonne": 2,
+            "explication": "1 L = 1 000 mL."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien de mètres dans 3 km ? Écris le nombre.",
+            "reponses": [
+              "3000",
+              "3 000"
+            ],
+            "placeholder": "un nombre",
+            "explication": "3 × 1 000 = 3 000 m."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien de minutes dans 2 heures ? Écris le nombre.",
+            "reponses": [
+              "120"
+            ],
+            "placeholder": "un nombre",
+            "explication": "2 × 60 = 120 minutes."
+          },
+          {
+            "type": "saisie",
+            "q": "Périmètre d'un carré de côté 10 cm ? (en cm)",
+            "reponses": [
+              "40",
+              "40cm",
+              "40 cm"
+            ],
+            "placeholder": "un nombre",
+            "explication": "10 × 4 = 40 cm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "francais",
+    "nom": "Français",
+    "icone": "📖",
+    "couleur": "#8E44AD",
+    "chapitres": [
+      {
+        "id": "nature-mots",
+        "titre": "La nature des mots",
+        "sous": "Nom, verbe, adjectif, déterminant",
+        "couleur": "#8E44AD",
+        "fiche": [
+          "Le NOM désigne une personne, un animal, une chose ou une idée (chien, école, joie).",
+          "Le VERBE exprime une action ou un état (courir, être, manger).",
+          "L'ADJECTIF qualifie le nom, il donne une précision (grand, rouge, joyeux).",
+          "Le DÉTERMINANT est placé devant le nom (le, la, un, des, mon, ce).",
+          "Le PRONOM remplace un nom (il, elle, nous, le, lui)."
+        ],
+        "questions": [
+          {
+            "q": "Dans « le chien », quel est le nom ?",
+            "choix": [
+              "le",
+              "chien",
+              "aucun",
+              "les deux"
+            ],
+            "bonne": 1,
+            "explication": "« Chien » est le nom ; « le » est le déterminant."
+          },
+          {
+            "q": "Quel mot est un verbe ?",
+            "choix": [
+              "rouge",
+              "manger",
+              "table",
+              "vite"
+            ],
+            "bonne": 1,
+            "explication": "« Manger » est un verbe (une action)."
+          },
+          {
+            "q": "Quel mot est un adjectif ?",
+            "choix": [
+              "grand",
+              "courir",
+              "maison",
+              "le"
+            ],
+            "bonne": 0,
+            "explication": "« Grand » qualifie un nom : c'est un adjectif."
+          },
+          {
+            "q": "Dans « une belle fleur », quel est le déterminant ?",
+            "choix": [
+              "une",
+              "belle",
+              "fleur",
+              "aucun"
+            ],
+            "bonne": 0,
+            "explication": "« Une » est le déterminant, placé devant le nom."
+          },
+          {
+            "q": "Quel mot est un nom ?",
+            "choix": [
+              "jouer",
+              "vite",
+              "école",
+              "beau"
+            ],
+            "bonne": 2,
+            "explication": "« École » désigne une chose : c'est un nom."
+          },
+          {
+            "q": "Dans « Elle chante », quel mot est un pronom ?",
+            "choix": [
+              "Elle",
+              "chante",
+              "aucun",
+              "les deux"
+            ],
+            "bonne": 0,
+            "explication": "« Elle » remplace un nom : c'est un pronom."
+          },
+          {
+            "q": "Quel mot est un adjectif dans « un petit chat » ?",
+            "choix": [
+              "un",
+              "petit",
+              "chat",
+              "aucun"
+            ],
+            "bonne": 1,
+            "explication": "« Petit » qualifie « chat » : c'est un adjectif."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un mot qui exprime une action ? (un ……)",
+            "reponses": [
+              "verbe",
+              "un verbe"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un verbe."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le mot placé devant le nom (le, la, un…) ?",
+            "reponses": [
+              "determinant",
+              "déterminant",
+              "un determinant",
+              "un déterminant"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un déterminant."
+          },
+          {
+            "type": "saisie",
+            "q": "Dans « le grand arbre », quel mot est le nom ?",
+            "reponses": [
+              "arbre",
+              "l'arbre"
+            ],
+            "placeholder": "un mot",
+            "explication": "« Arbre » est le nom."
+          }
+        ]
+      },
+      {
+        "id": "homophones",
+        "titre": "Les homophones",
+        "sous": "a/à, et/est, son/sont",
+        "couleur": "#C0392B",
+        "fiche": [
+          "« a » (verbe avoir) ou « à » (préposition) : on écrit « a » si on peut dire « avait ». Ex : il a faim (il avait faim).",
+          "« et » (= et puis) ou « est » (verbe être) : on écrit « est » si on peut dire « était ». Ex : il est grand (il était grand).",
+          "« son » (le sien) ou « sont » (verbe être) : on écrit « sont » si on peut dire « étaient ». Ex : ils sont là (ils étaient là).",
+          "« ces » (montre : ces livres) ou « ses » (les siens : ses jouets).",
+          "« on » (= il/elle) ou « ont » (verbe avoir) : « ont » si on peut dire « avaient »."
+        ],
+        "questions": [
+          {
+            "q": "Complète : « Il … faim. »",
+            "choix": [
+              "a",
+              "à",
+              "as",
+              "ah"
+            ],
+            "bonne": 0,
+            "explication": "« Il avait faim » fonctionne, donc « a » (verbe avoir)."
+          },
+          {
+            "q": "Complète : « Je vais … Paris. »",
+            "choix": [
+              "a",
+              "à",
+              "as",
+              "ah"
+            ],
+            "bonne": 1,
+            "explication": "« À Paris » : préposition, avec accent."
+          },
+          {
+            "q": "Complète : « Elle … grande. »",
+            "choix": [
+              "et",
+              "est",
+              "ai",
+              "ait"
+            ],
+            "bonne": 1,
+            "explication": "« Elle était grande » fonctionne, donc « est » (verbe être)."
+          },
+          {
+            "q": "Complète : « un chien … un chat »",
+            "choix": [
+              "et",
+              "est",
+              "ai",
+              "ait"
+            ],
+            "bonne": 0,
+            "explication": "On peut dire « et puis » : c'est « et » (conjonction)."
+          },
+          {
+            "q": "Complète : « Ils … contents. »",
+            "choix": [
+              "son",
+              "sont",
+              "sons",
+              "sont-ils"
+            ],
+            "bonne": 1,
+            "explication": "« Ils étaient contents » fonctionne, donc « sont »."
+          },
+          {
+            "q": "Complète : « Il prend … cartable. »",
+            "choix": [
+              "son",
+              "sont",
+              "sons",
+              "sion"
+            ],
+            "bonne": 0,
+            "explication": "Le cartable est le sien : « son » (déterminant possessif)."
+          },
+          {
+            "q": "Complète : « Elles … mangé. »",
+            "choix": [
+              "on",
+              "ont",
+              "ont",
+              "hon"
+            ],
+            "bonne": 1,
+            "explication": "« Elles avaient mangé » fonctionne, donc « ont » (verbe avoir)."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète avec a ou à : « Elle va … l'école. »",
+            "reponses": [
+              "à",
+              "a l'ecole",
+              "à l'école"
+            ],
+            "placeholder": "a ou à",
+            "explication": "« À l'école » : préposition, avec accent."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète avec et ou est : « Le ciel … bleu. »",
+            "reponses": [
+              "est"
+            ],
+            "placeholder": "et ou est",
+            "explication": "« Le ciel était bleu » → « est »."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète avec son ou sont : « Ses amis … là. »",
+            "reponses": [
+              "sont"
+            ],
+            "placeholder": "son ou sont",
+            "explication": "« Ses amis étaient là » → « sont »."
+          }
+        ]
+      },
+      {
+        "id": "synonymes-cm2",
+        "titre": "Synonymes et contraires",
+        "sous": "Sens proche, sens contraire",
+        "couleur": "#2980B9",
+        "fiche": [
+          "Un SYNONYME est un mot de sens proche. Ex : content ≈ heureux.",
+          "Un CONTRAIRE (antonyme) est un mot de sens opposé. Ex : grand ↔ petit.",
+          "Utiliser des synonymes évite de répéter le même mot.",
+          "Certains contraires se forment avec « in-, im-, dé- » : content ↔ mécontent, possible ↔ impossible.",
+          "Un mot peut avoir plusieurs synonymes : « joli » = beau, mignon, ravissant."
+        ],
+        "questions": [
+          {
+            "q": "Quel mot est synonyme de « content » ?",
+            "choix": [
+              "triste",
+              "heureux",
+              "fatigué",
+              "grand"
+            ],
+            "bonne": 1,
+            "explication": "« Heureux » est proche de « content »."
+          },
+          {
+            "q": "Quel est le contraire de « grand » ?",
+            "choix": [
+              "énorme",
+              "petit",
+              "haut",
+              "large"
+            ],
+            "bonne": 1,
+            "explication": "Le contraire de « grand » est « petit »."
+          },
+          {
+            "q": "Quel mot est synonyme de « rapide » ?",
+            "choix": [
+              "lent",
+              "vite",
+              "lourd",
+              "calme"
+            ],
+            "bonne": 1,
+            "explication": "« Vite/rapide » sont proches."
+          },
+          {
+            "q": "Quel est le contraire de « chaud » ?",
+            "choix": [
+              "froid",
+              "tiède",
+              "brûlant",
+              "doux"
+            ],
+            "bonne": 0,
+            "explication": "Le contraire de « chaud » est « froid »."
+          },
+          {
+            "q": "Quel mot est synonyme de « joli » ?",
+            "choix": [
+              "laid",
+              "beau",
+              "vieux",
+              "petit"
+            ],
+            "bonne": 1,
+            "explication": "« Beau » est synonyme de « joli »."
+          },
+          {
+            "q": "Quel est le contraire de « jour » ?",
+            "choix": [
+              "matin",
+              "soir",
+              "nuit",
+              "midi"
+            ],
+            "bonne": 2,
+            "explication": "Le contraire de « jour » est « nuit »."
+          },
+          {
+            "q": "Quel est le contraire de « content » avec un préfixe ?",
+            "choix": [
+              "heureux",
+              "mécontent",
+              "joyeux",
+              "ravi"
+            ],
+            "bonne": 1,
+            "explication": "Avec le préfixe « mé- » : mécontent."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un mot de sens proche d'un autre ?",
+            "reponses": [
+              "synonyme",
+              "un synonyme"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un synonyme."
+          },
+          {
+            "type": "saisie",
+            "q": "Donne le contraire de « petit » (un mot).",
+            "reponses": [
+              "grand"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le contraire de « petit » est « grand »."
+          },
+          {
+            "type": "saisie",
+            "q": "Donne le contraire de « ouvert » (un mot).",
+            "reponses": [
+              "ferme",
+              "fermé"
+            ],
+            "placeholder": "un mot",
+            "explication": "Le contraire d'« ouvert » est « fermé »."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physique-chimie",
+    "nom": "Physique-Chimie",
+    "icone": "⚛",
+    "couleur": "#6C5CE7",
+    "chapitres": [
+      {
+        "id": "etats-eau",
+        "titre": "Les états de l'eau",
+        "sous": "Glace, eau, vapeur",
+        "couleur": "#6C5CE7",
+        "fiche": [
+          "L'eau existe sous 3 états : SOLIDE (la glace), LIQUIDE (l'eau) et GAZEUX (la vapeur d'eau).",
+          "L'eau gèle (devient solide) à 0 °C. Elle bout (devient vapeur) à 100 °C.",
+          "La fonte de la glace : la glace fond et devient de l'eau liquide.",
+          "L'évaporation : l'eau liquide se transforme lentement en vapeur (le linge qui sèche).",
+          "La condensation : la vapeur d'eau redevient liquide (la buée sur une vitre froide)."
+        ],
+        "questions": [
+          {
+            "q": "Dans quel état est la glace ?",
+            "choix": [
+              "solide",
+              "liquide",
+              "gazeux",
+              "aucun"
+            ],
+            "bonne": 0,
+            "explication": "La glace est de l'eau à l'état solide."
+          },
+          {
+            "q": "À quelle température l'eau gèle-t-elle ?",
+            "choix": [
+              "0 °C",
+              "100 °C",
+              "10 °C",
+              "50 °C"
+            ],
+            "bonne": 0,
+            "explication": "L'eau gèle à 0 °C."
+          },
+          {
+            "q": "À quelle température l'eau bout-elle ?",
+            "choix": [
+              "50 °C",
+              "100 °C",
+              "0 °C",
+              "200 °C"
+            ],
+            "bonne": 1,
+            "explication": "L'eau bout à 100 °C."
+          },
+          {
+            "q": "La vapeur d'eau est de l'eau à l'état…",
+            "choix": [
+              "solide",
+              "liquide",
+              "gazeux",
+              "glacé"
+            ],
+            "bonne": 2,
+            "explication": "La vapeur d'eau est l'état gazeux de l'eau."
+          },
+          {
+            "q": "Quand un glaçon fond, il devient…",
+            "choix": [
+              "de la vapeur",
+              "de l'eau liquide",
+              "de la glace",
+              "de l'air"
+            ],
+            "bonne": 1,
+            "explication": "En fondant, la glace devient de l'eau liquide."
+          },
+          {
+            "q": "La buée sur une vitre froide, c'est de la vapeur qui…",
+            "choix": [
+              "gèle",
+              "redevient liquide",
+              "disparaît",
+              "chauffe"
+            ],
+            "bonne": 1,
+            "explication": "La vapeur se transforme en gouttelettes liquides : la condensation."
+          },
+          {
+            "q": "Le linge qui sèche dehors illustre…",
+            "choix": [
+              "la fonte",
+              "l'évaporation",
+              "le gel",
+              "la condensation"
+            ],
+            "bonne": 1,
+            "explication": "L'eau du linge s'évapore (passe à l'état de vapeur)."
+          },
+          {
+            "type": "saisie",
+            "q": "À quelle température (en °C) l'eau gèle-t-elle ?",
+            "reponses": [
+              "0",
+              "0°c",
+              "0 °c"
+            ],
+            "placeholder": "un nombre",
+            "explication": "L'eau gèle à 0 °C."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle l'eau à l'état solide ?",
+            "reponses": [
+              "glace",
+              "la glace"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la glace."
+          },
+          {
+            "type": "saisie",
+            "q": "À quelle température (en °C) l'eau bout-elle ?",
+            "reponses": [
+              "100",
+              "100°c",
+              "100 °c"
+            ],
+            "placeholder": "un nombre",
+            "explication": "L'eau bout à 100 °C."
+          }
+        ]
+      },
+      {
+        "id": "electricite-cm2",
+        "titre": "L'électricité",
+        "sous": "Circuit, conducteurs, isolants",
+        "couleur": "#F39C12",
+        "fiche": [
+          "Un circuit électrique simple comprend une PILE, des FILS et une AMPOULE (ou un moteur).",
+          "L'ampoule s'allume seulement si le circuit est FERMÉ (une boucle complète).",
+          "Un INTERRUPTEUR permet d'ouvrir (éteindre) ou fermer (allumer) le circuit.",
+          "Un matériau CONDUCTEUR laisse passer le courant (les métaux). Un ISOLANT ne le laisse pas passer (plastique, bois).",
+          "Attention au danger : il ne faut jamais jouer avec les prises électriques de la maison."
+        ],
+        "questions": [
+          {
+            "q": "Qu'est-ce qui fournit l'électricité dans un circuit simple ?",
+            "choix": [
+              "l'ampoule",
+              "la pile",
+              "le fil",
+              "l'interrupteur"
+            ],
+            "bonne": 1,
+            "explication": "La pile fournit l'énergie électrique."
+          },
+          {
+            "q": "L'ampoule s'allume si le circuit est…",
+            "choix": [
+              "ouvert",
+              "fermé",
+              "cassé",
+              "en plastique"
+            ],
+            "bonne": 1,
+            "explication": "Le courant circule seulement dans un circuit fermé."
+          },
+          {
+            "q": "À quoi sert un interrupteur ?",
+            "choix": [
+              "à produire du courant",
+              "à ouvrir ou fermer le circuit",
+              "à éclairer",
+              "à mesurer"
+            ],
+            "bonne": 1,
+            "explication": "L'interrupteur ouvre ou ferme le circuit."
+          },
+          {
+            "q": "Lequel est un conducteur ?",
+            "choix": [
+              "le plastique",
+              "le métal",
+              "le bois",
+              "le verre"
+            ],
+            "bonne": 1,
+            "explication": "Les métaux sont des conducteurs."
+          },
+          {
+            "q": "Lequel est un isolant ?",
+            "choix": [
+              "le fer",
+              "le cuivre",
+              "le plastique",
+              "l'aluminium"
+            ],
+            "bonne": 2,
+            "explication": "Le plastique est un isolant."
+          },
+          {
+            "q": "Quand l'interrupteur est ouvert, l'ampoule est…",
+            "choix": [
+              "allumée",
+              "éteinte",
+              "cassée",
+              "chaude"
+            ],
+            "bonne": 1,
+            "explication": "Circuit ouvert = pas de courant = ampoule éteinte."
+          },
+          {
+            "q": "Que ne faut-il jamais faire ?",
+            "choix": [
+              "fermer un circuit",
+              "jouer avec les prises de la maison",
+              "allumer une lampe",
+              "utiliser une pile"
+            ],
+            "bonne": 1,
+            "explication": "Les prises de la maison sont dangereuses : on n'y touche pas."
+          },
+          {
+            "type": "saisie",
+            "q": "Qu'est-ce qui fournit le courant dans un circuit simple ? (la ……)",
+            "reponses": [
+              "pile",
+              "la pile"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la pile."
+          },
+          {
+            "type": "saisie",
+            "q": "Un matériau qui laisse passer le courant est un ……",
+            "reponses": [
+              "conducteur",
+              "un conducteur"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un conducteur."
+          },
+          {
+            "type": "saisie",
+            "q": "Un matériau qui ne laisse pas passer le courant est un ……",
+            "reponses": [
+              "isolant",
+              "un isolant"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un isolant."
+          }
+        ]
+      },
+      {
+        "id": "systeme-solaire",
+        "titre": "Le ciel et la Terre",
+        "sous": "Système solaire, jour et nuit",
+        "couleur": "#00B894",
+        "fiche": [
+          "La TERRE est une planète qui tourne autour du SOLEIL en un an environ.",
+          "La Terre tourne aussi sur elle-même en 24 heures : c'est ce qui crée le JOUR et la NUIT.",
+          "La LUNE tourne autour de la Terre. Elle ne produit pas de lumière : elle renvoie celle du Soleil.",
+          "Le Soleil est une ÉTOILE : il produit sa propre lumière et sa chaleur.",
+          "Il y a 8 planètes dans le système solaire (Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune)."
+        ],
+        "questions": [
+          {
+            "q": "Autour de quoi tourne la Terre ?",
+            "choix": [
+              "la Lune",
+              "le Soleil",
+              "Mars",
+              "une étoile lointaine"
+            ],
+            "bonne": 1,
+            "explication": "La Terre tourne autour du Soleil."
+          },
+          {
+            "q": "Qu'est-ce qui crée le jour et la nuit ?",
+            "choix": [
+              "la Terre qui tourne sur elle-même",
+              "la Lune",
+              "les nuages",
+              "le vent"
+            ],
+            "bonne": 0,
+            "explication": "La Terre tourne sur elle-même en 24 h : jour et nuit."
+          },
+          {
+            "q": "Le Soleil est…",
+            "choix": [
+              "une planète",
+              "une étoile",
+              "un satellite",
+              "une comète"
+            ],
+            "bonne": 1,
+            "explication": "Le Soleil est une étoile : il produit sa lumière."
+          },
+          {
+            "q": "La Lune tourne autour de…",
+            "choix": [
+              "la Terre",
+              "le Soleil",
+              "Mars",
+              "Jupiter"
+            ],
+            "bonne": 0,
+            "explication": "La Lune tourne autour de la Terre."
+          },
+          {
+            "q": "Combien de planètes dans le système solaire ?",
+            "choix": [
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "bonne": 1,
+            "explication": "Il y a 8 planètes."
+          },
+          {
+            "q": "La Lune produit-elle sa propre lumière ?",
+            "choix": [
+              "oui",
+              "non, elle renvoie celle du Soleil",
+              "parfois",
+              "seulement la nuit"
+            ],
+            "bonne": 1,
+            "explication": "La Lune ne produit pas de lumière : elle renvoie celle du Soleil."
+          },
+          {
+            "q": "En combien de temps la Terre tourne-t-elle sur elle-même ?",
+            "choix": [
+              "1 heure",
+              "24 heures",
+              "1 an",
+              "1 mois"
+            ],
+            "bonne": 1,
+            "explication": "En 24 heures (un jour)."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle notre étoile, qui éclaire la Terre ?",
+            "reponses": [
+              "soleil",
+              "le soleil"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le Soleil."
+          },
+          {
+            "type": "saisie",
+            "q": "Combien de planètes compte le système solaire ?",
+            "reponses": [
+              "8",
+              "huit"
+            ],
+            "placeholder": "un nombre",
+            "explication": "Il y a 8 planètes."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel astre tourne autour de la Terre ?",
+            "reponses": [
+              "lune",
+              "la lune"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la Lune."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "svt",
+    "nom": "SVT",
+    "icone": "🧬",
+    "couleur": "#00B894",
+    "chapitres": [
+      {
+        "id": "corps-humain",
+        "titre": "Le corps humain",
+        "sous": "Squelette, muscles, organes",
+        "couleur": "#00B894",
+        "fiche": [
+          "Le SQUELETTE est l'ensemble des OS. Il soutient le corps et protège les organes.",
+          "Les MUSCLES sont attachés aux os : en se contractant, ils font bouger le corps.",
+          "Le CŒUR est un muscle qui pompe le sang dans tout le corps.",
+          "Les POUMONS servent à respirer : ils font entrer le dioxygène et rejettent le dioxyde de carbone.",
+          "Le cerveau commande le corps ; il reçoit les informations des organes des sens."
+        ],
+        "questions": [
+          {
+            "q": "Comment s'appelle l'ensemble des os du corps ?",
+            "choix": [
+              "les muscles",
+              "le squelette",
+              "la peau",
+              "le sang"
+            ],
+            "bonne": 1,
+            "explication": "L'ensemble des os forme le squelette."
+          },
+          {
+            "q": "Qu'est-ce qui fait bouger le corps ?",
+            "choix": [
+              "les os seuls",
+              "les muscles",
+              "le sang",
+              "la peau"
+            ],
+            "bonne": 1,
+            "explication": "Les muscles, en se contractant, font bouger le corps."
+          },
+          {
+            "q": "Quel organe pompe le sang ?",
+            "choix": [
+              "le poumon",
+              "le cœur",
+              "l'estomac",
+              "le cerveau"
+            ],
+            "bonne": 1,
+            "explication": "Le cœur pompe le sang dans tout le corps."
+          },
+          {
+            "q": "À quoi servent les poumons ?",
+            "choix": [
+              "à digérer",
+              "à respirer",
+              "à voir",
+              "à marcher"
+            ],
+            "bonne": 1,
+            "explication": "Les poumons servent à respirer."
+          },
+          {
+            "q": "Le squelette sert à…",
+            "choix": [
+              "digérer les aliments",
+              "soutenir le corps et protéger les organes",
+              "faire circuler le sang",
+              "produire de l'énergie"
+            ],
+            "bonne": 1,
+            "explication": "Le squelette soutient le corps et protège les organes."
+          },
+          {
+            "q": "Quel organe commande le corps ?",
+            "choix": [
+              "le cœur",
+              "le cerveau",
+              "l'estomac",
+              "les muscles"
+            ],
+            "bonne": 1,
+            "explication": "Le cerveau commande le corps."
+          },
+          {
+            "q": "Les muscles sont attachés…",
+            "choix": [
+              "à la peau",
+              "aux os",
+              "au sang",
+              "aux cheveux"
+            ],
+            "bonne": 1,
+            "explication": "Les muscles sont attachés aux os."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle l'ensemble des os du corps ?",
+            "reponses": [
+              "squelette",
+              "le squelette"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le squelette."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel organe pompe le sang ? (le ……)",
+            "reponses": [
+              "coeur",
+              "cœur",
+              "le coeur",
+              "le cœur"
+            ],
+            "placeholder": "un organe",
+            "explication": "C'est le cœur."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel organe sert à respirer ? (les ……)",
+            "reponses": [
+              "poumons",
+              "les poumons",
+              "poumon"
+            ],
+            "placeholder": "un organe",
+            "explication": "Ce sont les poumons."
+          }
+        ]
+      },
+      {
+        "id": "alimentation-cm2",
+        "titre": "L'alimentation",
+        "sous": "Bien manger, groupes d'aliments",
+        "couleur": "#E17055",
+        "fiche": [
+          "Les aliments donnent de l'ÉNERGIE et permettent au corps de grandir et de bouger.",
+          "Il faut manger VARIÉ : fruits et légumes, féculents (pain, pâtes, riz), produits laitiers, viande/poisson/œufs.",
+          "Il faut LIMITER les aliments trop sucrés (bonbons, sodas) et trop gras (frites, chips).",
+          "Il faut boire de l'EAU régulièrement : c'est la seule boisson indispensable.",
+          "Bien manger et bouger chaque jour aide à rester en bonne santé."
+        ],
+        "questions": [
+          {
+            "q": "Pour être en bonne santé, il faut manger…",
+            "choix": [
+              "toujours pareil",
+              "varié",
+              "seulement du sucre",
+              "sans boire"
+            ],
+            "bonne": 1,
+            "explication": "Il faut manger varié et équilibré."
+          },
+          {
+            "q": "Quelle boisson est indispensable ?",
+            "choix": [
+              "le soda",
+              "l'eau",
+              "le jus de fruits",
+              "le sirop"
+            ],
+            "bonne": 1,
+            "explication": "L'eau est la seule boisson indispensable."
+          },
+          {
+            "q": "Que faut-il limiter ?",
+            "choix": [
+              "les légumes",
+              "les aliments trop sucrés et trop gras",
+              "l'eau",
+              "les fruits"
+            ],
+            "bonne": 1,
+            "explication": "On limite le sucre et le gras en excès."
+          },
+          {
+            "q": "Le pain, les pâtes et le riz sont des…",
+            "choix": [
+              "fruits",
+              "féculents",
+              "produits laitiers",
+              "boissons"
+            ],
+            "bonne": 1,
+            "explication": "Ce sont des féculents."
+          },
+          {
+            "q": "Que donnent les aliments au corps ?",
+            "choix": [
+              "de l'énergie",
+              "de l'électricité",
+              "de l'air",
+              "de l'eau salée"
+            ],
+            "bonne": 0,
+            "explication": "Les aliments donnent de l'énergie."
+          },
+          {
+            "q": "Pour rester en bonne santé, il faut aussi…",
+            "choix": [
+              "rester assis toute la journée",
+              "bouger chaque jour",
+              "manger beaucoup de bonbons",
+              "sauter des repas"
+            ],
+            "bonne": 1,
+            "explication": "Il faut bouger (faire de l'activité physique) chaque jour."
+          },
+          {
+            "q": "Le lait et le fromage sont des…",
+            "choix": [
+              "féculents",
+              "produits laitiers",
+              "légumes",
+              "boissons"
+            ],
+            "bonne": 1,
+            "explication": "Ce sont des produits laitiers."
+          },
+          {
+            "type": "saisie",
+            "q": "Quelle boisson est indispensable au corps ?",
+            "reponses": [
+              "eau",
+              "l'eau",
+              "de l'eau"
+            ],
+            "placeholder": "une boisson",
+            "explication": "C'est l'eau."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : pour être en bonne santé, il faut manger …",
+            "reponses": [
+              "varie",
+              "varié",
+              "equilibre",
+              "équilibré"
+            ],
+            "placeholder": "un mot",
+            "explication": "Il faut manger varié / équilibré."
+          },
+          {
+            "type": "saisie",
+            "q": "Le pain et les pâtes sont des … (groupe d'aliments).",
+            "reponses": [
+              "feculents",
+              "féculents",
+              "feculent",
+              "féculent"
+            ],
+            "placeholder": "un mot",
+            "explication": "Ce sont des féculents."
+          }
+        ]
+      },
+      {
+        "id": "vivant",
+        "titre": "Le monde vivant",
+        "sous": "Animaux, plantes, croissance",
+        "couleur": "#16A085",
+        "fiche": [
+          "Les êtres vivants NAISSENT, GRANDISSENT, se REPRODUISENT et MEURENT.",
+          "Les VÉGÉTAUX (plantes) ont besoin d'eau, de lumière et de terre pour pousser.",
+          "Les ANIMAUX se nourrissent : certains mangent des plantes (herbivores), d'autres des animaux (carnivores), d'autres les deux (omnivores).",
+          "Une graine germe et donne une nouvelle plante : c'est la germination.",
+          "La chaîne alimentaire relie les êtres vivants : la plante est mangée par l'herbivore, mangé par le carnivore."
+        ],
+        "questions": [
+          {
+            "q": "De quoi une plante a-t-elle besoin pour pousser ?",
+            "choix": [
+              "d'eau et de lumière",
+              "de sel seulement",
+              "d'obscurité",
+              "de plastique"
+            ],
+            "bonne": 0,
+            "explication": "Une plante a besoin d'eau, de lumière et de terre."
+          },
+          {
+            "q": "Un animal qui mange des plantes est…",
+            "choix": [
+              "carnivore",
+              "herbivore",
+              "omnivore",
+              "végétal"
+            ],
+            "bonne": 1,
+            "explication": "Un herbivore mange des plantes."
+          },
+          {
+            "q": "Un animal qui mange de la viande est…",
+            "choix": [
+              "herbivore",
+              "carnivore",
+              "végétal",
+              "minéral"
+            ],
+            "bonne": 1,
+            "explication": "Un carnivore mange des animaux."
+          },
+          {
+            "q": "Comment appelle-t-on un animal qui mange plantes ET animaux ?",
+            "choix": [
+              "herbivore",
+              "carnivore",
+              "omnivore",
+              "aucun"
+            ],
+            "bonne": 2,
+            "explication": "Un omnivore mange les deux (comme l'humain)."
+          },
+          {
+            "q": "Quand une graine se met à pousser, c'est la…",
+            "choix": [
+              "germination",
+              "digestion",
+              "respiration",
+              "fonte"
+            ],
+            "bonne": 0,
+            "explication": "La graine germe : c'est la germination."
+          },
+          {
+            "q": "Les êtres vivants…",
+            "choix": [
+              "ne changent jamais",
+              "naissent, grandissent, se reproduisent et meurent",
+              "sont tous des plantes",
+              "ne mangent pas"
+            ],
+            "bonne": 1,
+            "explication": "C'est le cycle de la vie."
+          },
+          {
+            "q": "Dans une chaîne alimentaire, la plante est mangée par…",
+            "choix": [
+              "le carnivore",
+              "l'herbivore",
+              "le soleil",
+              "l'eau"
+            ],
+            "bonne": 1,
+            "explication": "L'herbivore mange la plante."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on un animal qui ne mange que des plantes ?",
+            "reponses": [
+              "herbivore",
+              "un herbivore"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un herbivore."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment appelle-t-on le moment où une graine se met à pousser ?",
+            "reponses": [
+              "germination",
+              "la germination"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est la germination."
+          },
+          {
+            "type": "saisie",
+            "q": "Un animal qui mange plantes et animaux est un ……",
+            "reponses": [
+              "omnivore",
+              "un omnivore"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est un omnivore."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "histoire-geo",
+    "nom": "Histoire-Géo",
+    "icone": "🌍",
+    "couleur": "#E67E22",
+    "chapitres": [
+      {
+        "id": "republique",
+        "titre": "La République française",
+        "sous": "Symboles et valeurs",
+        "couleur": "#E67E22",
+        "fiche": [
+          "La France est une RÉPUBLIQUE : le peuple choisit ses dirigeants par le vote (élections).",
+          "La devise de la France est : LIBERTÉ, ÉGALITÉ, FRATERNITÉ.",
+          "Le drapeau français est BLEU, BLANC, ROUGE (tricolore).",
+          "MARIANNE est le symbole de la République française. L'hymne national est LA MARSEILLAISE.",
+          "La fête nationale est le 14 JUILLET (souvenir de la prise de la Bastille en 1789)."
+        ],
+        "questions": [
+          {
+            "q": "Quelle est la devise de la France ?",
+            "choix": [
+              "Liberté, Égalité, Fraternité",
+              "Un pour tous",
+              "Paix et amour",
+              "Travail, Famille"
+            ],
+            "bonne": 0,
+            "explication": "La devise est : Liberté, Égalité, Fraternité."
+          },
+          {
+            "q": "Quelles sont les couleurs du drapeau français ?",
+            "choix": [
+              "rouge et blanc",
+              "bleu, blanc, rouge",
+              "bleu et jaune",
+              "vert, blanc, rouge"
+            ],
+            "bonne": 1,
+            "explication": "Le drapeau est bleu, blanc, rouge."
+          },
+          {
+            "q": "Quand est la fête nationale française ?",
+            "choix": [
+              "1er janvier",
+              "14 juillet",
+              "25 décembre",
+              "1er mai"
+            ],
+            "bonne": 1,
+            "explication": "La fête nationale est le 14 juillet."
+          },
+          {
+            "q": "Comment s'appelle l'hymne national français ?",
+            "choix": [
+              "La Marseillaise",
+              "Le Chant du départ",
+              "La Marianne",
+              "L'Hymne à la joie"
+            ],
+            "bonne": 0,
+            "explication": "L'hymne national est La Marseillaise."
+          },
+          {
+            "q": "Qui est le symbole de la République française ?",
+            "choix": [
+              "Jeanne d'Arc",
+              "Marianne",
+              "Napoléon",
+              "Astérix"
+            ],
+            "bonne": 1,
+            "explication": "Marianne symbolise la République."
+          },
+          {
+            "q": "Dans une République, les dirigeants sont…",
+            "choix": [
+              "choisis par le roi",
+              "élus par le peuple",
+              "tirés au sort",
+              "héréditaires"
+            ],
+            "bonne": 1,
+            "explication": "Dans une République, le peuple élit ses dirigeants."
+          },
+          {
+            "q": "Le 14 juillet rappelle la prise de…",
+            "choix": [
+              "la Bastille",
+              "Paris",
+              "Versailles",
+              "la Concorde"
+            ],
+            "bonne": 0,
+            "explication": "Le 14 juillet 1789 : la prise de la Bastille."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel jour (jour et mois) est la fête nationale française ?",
+            "reponses": [
+              "14 juillet",
+              "14/07",
+              "14 juillet"
+            ],
+            "placeholder": "jour et mois",
+            "explication": "Le 14 juillet."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète la devise : Liberté, Égalité, ……",
+            "reponses": [
+              "fraternite",
+              "fraternité",
+              "la fraternite",
+              "la fraternité"
+            ],
+            "placeholder": "un mot",
+            "explication": "Liberté, Égalité, Fraternité."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment s'appelle l'hymne national de la France ?",
+            "reponses": [
+              "la marseillaise",
+              "marseillaise"
+            ],
+            "placeholder": "un nom",
+            "explication": "La Marseillaise."
+          }
+        ]
+      },
+      {
+        "id": "guerres",
+        "titre": "Les guerres mondiales",
+        "sous": "1914-1918 et 1939-1945",
+        "couleur": "#7F8C8D",
+        "fiche": [
+          "La Première Guerre mondiale a eu lieu de 1914 à 1918. Les soldats français étaient surnommés les « poilus ».",
+          "La Seconde Guerre mondiale a eu lieu de 1939 à 1945.",
+          "Le 11 novembre commémore la fin de la Première Guerre mondiale (armistice de 1918).",
+          "Le 8 mai commémore la fin de la Seconde Guerre mondiale en Europe (1945).",
+          "Ces guerres ont causé énormément de victimes ; on se souvient pour la paix."
+        ],
+        "questions": [
+          {
+            "q": "Quand a eu lieu la Première Guerre mondiale ?",
+            "choix": [
+              "1914-1918",
+              "1939-1945",
+              "1800-1815",
+              "1950-1960"
+            ],
+            "bonne": 0,
+            "explication": "La Première Guerre mondiale : 1914 à 1918."
+          },
+          {
+            "q": "Quand a eu lieu la Seconde Guerre mondiale ?",
+            "choix": [
+              "1914-1918",
+              "1939-1945",
+              "1789-1799",
+              "1900-1910"
+            ],
+            "bonne": 1,
+            "explication": "La Seconde Guerre mondiale : 1939 à 1945."
+          },
+          {
+            "q": "Comment surnommait-on les soldats français de 14-18 ?",
+            "choix": [
+              "les bleus",
+              "les poilus",
+              "les casques",
+              "les sans-culottes"
+            ],
+            "bonne": 1,
+            "explication": "On les appelait les « poilus »."
+          },
+          {
+            "q": "Que commémore le 11 novembre ?",
+            "choix": [
+              "la fin de la 1re Guerre mondiale",
+              "la fête nationale",
+              "Noël",
+              "la Révolution"
+            ],
+            "bonne": 0,
+            "explication": "Le 11 novembre 1918 : armistice, fin de la 1re Guerre."
+          },
+          {
+            "q": "Que commémore le 8 mai ?",
+            "choix": [
+              "la fin de la 2de Guerre mondiale en Europe",
+              "le début de l'école",
+              "la fête du travail",
+              "la prise de la Bastille"
+            ],
+            "bonne": 0,
+            "explication": "Le 8 mai 1945 : fin de la 2de Guerre mondiale en Europe."
+          },
+          {
+            "q": "Combien de guerres mondiales y a-t-il eu au XXe siècle ?",
+            "choix": [
+              "une",
+              "deux",
+              "trois",
+              "quatre"
+            ],
+            "bonne": 1,
+            "explication": "Deux guerres mondiales : 14-18 et 39-45."
+          },
+          {
+            "q": "Pourquoi se souvient-on de ces guerres ?",
+            "choix": [
+              "pour recommencer",
+              "pour la paix et ne pas oublier",
+              "pour s'amuser",
+              "sans raison"
+            ],
+            "bonne": 1,
+            "explication": "On se souvient pour la paix et le respect des victimes."
+          },
+          {
+            "type": "saisie",
+            "q": "En quelle année s'est terminée la Première Guerre mondiale ? (4 chiffres)",
+            "reponses": [
+              "1918"
+            ],
+            "placeholder": "une année",
+            "explication": "En 1918."
+          },
+          {
+            "type": "saisie",
+            "q": "En quelle année s'est terminée la Seconde Guerre mondiale ? (4 chiffres)",
+            "reponses": [
+              "1945"
+            ],
+            "placeholder": "une année",
+            "explication": "En 1945."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment surnommait-on les soldats français de 1914-1918 ?",
+            "reponses": [
+              "poilus",
+              "les poilus",
+              "poilu"
+            ],
+            "placeholder": "un mot",
+            "explication": "Les poilus."
+          }
+        ]
+      },
+      {
+        "id": "se-deplacer",
+        "titre": "Se déplacer et communiquer",
+        "sous": "Transports et communication",
+        "couleur": "#16A085",
+        "fiche": [
+          "Pour se déplacer, on utilise différents MOYENS DE TRANSPORT : voiture, train, avion, bateau, vélo.",
+          "Le TRAIN et l'avion permettent de parcourir de longues distances rapidement.",
+          "Pour communiquer à distance, on utilise le téléphone, Internet, les lettres.",
+          "INTERNET permet d'envoyer des messages et des informations partout dans le monde très vite.",
+          "Il faut faire attention à sa sécurité sur Internet : ne pas donner d'informations personnelles à des inconnus."
+        ],
+        "questions": [
+          {
+            "q": "Lequel est un moyen de transport ?",
+            "choix": [
+              "le téléphone",
+              "le train",
+              "la lettre",
+              "Internet"
+            ],
+            "bonne": 1,
+            "explication": "Le train est un moyen de transport."
+          },
+          {
+            "q": "Quel moyen permet de traverser un océan rapidement ?",
+            "choix": [
+              "le vélo",
+              "l'avion",
+              "la marche",
+              "la trottinette"
+            ],
+            "bonne": 1,
+            "explication": "L'avion parcourt de longues distances rapidement."
+          },
+          {
+            "q": "Lequel sert à communiquer à distance ?",
+            "choix": [
+              "la voiture",
+              "le téléphone",
+              "le bateau",
+              "le vélo"
+            ],
+            "bonne": 1,
+            "explication": "Le téléphone sert à communiquer."
+          },
+          {
+            "q": "Qu'est-ce qui permet d'envoyer des messages partout dans le monde très vite ?",
+            "choix": [
+              "la lettre à cheval",
+              "Internet",
+              "le vélo",
+              "la marche"
+            ],
+            "bonne": 1,
+            "explication": "Internet permet de communiquer très vite dans le monde entier."
+          },
+          {
+            "q": "Sur Internet, il faut…",
+            "choix": [
+              "donner son adresse à tout le monde",
+              "protéger ses informations personnelles",
+              "parler à tous les inconnus",
+              "tout partager"
+            ],
+            "bonne": 1,
+            "explication": "On protège ses informations personnelles pour sa sécurité."
+          },
+          {
+            "q": "Lequel est le plus rapide pour un long trajet ?",
+            "choix": [
+              "le vélo",
+              "l'avion",
+              "la marche",
+              "la trottinette"
+            ],
+            "bonne": 1,
+            "explication": "L'avion est le plus rapide sur de longues distances."
+          },
+          {
+            "q": "Un moyen de transport écologique et sans moteur est…",
+            "choix": [
+              "l'avion",
+              "le vélo",
+              "la voiture",
+              "le train"
+            ],
+            "bonne": 1,
+            "explication": "Le vélo ne pollue pas et n'a pas de moteur."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel réseau mondial permet d'envoyer des messages très vite partout ?",
+            "reponses": [
+              "internet",
+              "l'internet"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est Internet."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel moyen de transport vole dans le ciel ?",
+            "reponses": [
+              "avion",
+              "l'avion",
+              "un avion"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est l'avion."
+          },
+          {
+            "type": "saisie",
+            "q": "Quel moyen de transport roule sur des rails ?",
+            "reponses": [
+              "train",
+              "le train",
+              "un train"
+            ],
+            "placeholder": "un mot",
+            "explication": "C'est le train."
+          }
+        ]
+      }
+    ]
+  }
+]
