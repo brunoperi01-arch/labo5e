@@ -1897,5 +1897,344 @@
         ]
       }
     ]
+  },
+  {
+    "id": "anglais",
+    "nom": "Anglais",
+    "icone": "🇬🇧",
+    "couleur": "#E11D48",
+    "chapitres": [
+      {
+        "id": "vocabulaire-5e",
+        "titre": "Vocabulaire du quotidien",
+        "sous": "Famille, repas, moments",
+        "couleur": "#E11D48",
+        "fiche": [
+          "La famille : mother (mère), father (père), sister (sœur), brother (frère), parents (parents).",
+          "Les repas : breakfast (petit-déjeuner), lunch (déjeuner), dinner (dîner).",
+          "Les moments : morning (matin), afternoon (après-midi), evening (soir), night (nuit).",
+          "Les jours : Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+          "Attention au faux-ami : « a library » = une bibliothèque (pas une librairie)."
+        ],
+        "questions": [
+          {
+            "q": "Que veut dire « breakfast » ?",
+            "choix": [
+              "déjeuner",
+              "petit-déjeuner",
+              "dîner",
+              "goûter"
+            ],
+            "bonne": 1,
+            "explication": "« Breakfast » = petit-déjeuner."
+          },
+          {
+            "q": "Comment dit-on « sœur » ?",
+            "choix": [
+              "brother",
+              "sister",
+              "mother",
+              "father"
+            ],
+            "bonne": 1,
+            "explication": "« Sister » = sœur."
+          },
+          {
+            "q": "Que veut dire « evening » ?",
+            "choix": [
+              "matin",
+              "après-midi",
+              "soir",
+              "nuit"
+            ],
+            "bonne": 2,
+            "explication": "« Evening » = soir."
+          },
+          {
+            "q": "« a library » est…",
+            "choix": [
+              "une librairie",
+              "une bibliothèque",
+              "un livre",
+              "une liberté"
+            ],
+            "bonne": 1,
+            "explication": "Faux-ami : « library » = bibliothèque."
+          },
+          {
+            "q": "Que veut dire « Wednesday » ?",
+            "choix": [
+              "mardi",
+              "mercredi",
+              "jeudi",
+              "vendredi"
+            ],
+            "bonne": 1,
+            "explication": "« Wednesday » = mercredi."
+          },
+          {
+            "q": "Comment dit-on « déjeuner » (repas du midi) ?",
+            "choix": [
+              "breakfast",
+              "lunch",
+              "dinner",
+              "snack"
+            ],
+            "bonne": 1,
+            "explication": "« Lunch » = déjeuner."
+          },
+          {
+            "q": "Que veut dire « father » ?",
+            "choix": [
+              "mère",
+              "père",
+              "frère",
+              "oncle"
+            ],
+            "bonne": 1,
+            "explication": "« Father » = père."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « mère » en anglais ? (6 lettres)",
+            "reponses": [
+              "mother"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Mother » = mère."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « petit-déjeuner » en anglais ?",
+            "reponses": [
+              "breakfast"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Breakfast » = petit-déjeuner."
+          }
+        ]
+      },
+      {
+        "id": "grammaire-5e",
+        "titre": "Grammaire : to be, to have",
+        "sous": "Être, avoir, pronoms",
+        "couleur": "#DB2777",
+        "fiche": [
+          "To be (être) : I am, you are, he/she/it is, we are, they are.",
+          "To have (avoir) : I have, you have, he/she has, we have, they have.",
+          "Les pronoms : I (je), you (tu/vous), he (il), she (elle), it (ça), we (nous), they (ils/elles).",
+          "Le pluriel se forme souvent avec -s : one book, two books.",
+          "Pour poser une question au présent simple : Do you…? / Does he…?"
+        ],
+        "questions": [
+          {
+            "q": "Complète : « She ___ my sister. »",
+            "choix": [
+              "am",
+              "is",
+              "are",
+              "be"
+            ],
+            "bonne": 1,
+            "explication": "Avec « she » : is."
+          },
+          {
+            "q": "Complète : « They ___ happy. »",
+            "choix": [
+              "am",
+              "is",
+              "are",
+              "be"
+            ],
+            "bonne": 2,
+            "explication": "Avec « they » : are."
+          },
+          {
+            "q": "Complète : « He ___ a dog. » (avoir)",
+            "choix": [
+              "have",
+              "has",
+              "is",
+              "are"
+            ],
+            "bonne": 1,
+            "explication": "Avec « he », to have → has."
+          },
+          {
+            "q": "Que veut dire le pronom « they » ?",
+            "choix": [
+              "il",
+              "elle",
+              "ils/elles",
+              "nous"
+            ],
+            "bonne": 2,
+            "explication": "« They » = ils / elles."
+          },
+          {
+            "q": "Quel est le pluriel de « box » ?",
+            "choix": [
+              "boxs",
+              "boxes",
+              "box",
+              "boxies"
+            ],
+            "bonne": 1,
+            "explication": "Les mots en -x prennent -es : boxes."
+          },
+          {
+            "q": "Complète la question : « ___ she like music? »",
+            "choix": [
+              "Do",
+              "Does",
+              "Is",
+              "Are"
+            ],
+            "bonne": 1,
+            "explication": "3e personne (she) au présent simple → Does."
+          },
+          {
+            "q": "Complète : « I ___ twelve years old. »",
+            "choix": [
+              "am",
+              "is",
+              "are",
+              "have"
+            ],
+            "bonne": 0,
+            "explication": "Avec « I » : am. (On dit « I am twelve ».)"
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : « You ___ my friend. » (verbe être)",
+            "reponses": [
+              "are"
+            ],
+            "placeholder": "am / is / are",
+            "explication": "Avec « you » : are."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : « He ___ (to have) two cats. »",
+            "reponses": [
+              "has"
+            ],
+            "placeholder": "have / has",
+            "explication": "Avec « he » : has."
+          }
+        ]
+      },
+      {
+        "id": "questions-5e",
+        "titre": "Poser des questions",
+        "sous": "Se présenter, demander",
+        "couleur": "#9333EA",
+        "fiche": [
+          "What's your name? (Comment t'appelles-tu ?) → My name is…",
+          "How old are you? (Quel âge as-tu ?) → I am 12 (years old).",
+          "Where do you live? (Où habites-tu ?) → I live in…",
+          "How are you? (Comment vas-tu ?) → I'm fine, thank you.",
+          "Do you like…? (Aimes-tu… ?) → Yes, I do / No, I don't."
+        ],
+        "questions": [
+          {
+            "q": "« What's your name? » demande…",
+            "choix": [
+              "ton âge",
+              "ton nom",
+              "où tu habites",
+              "l'heure"
+            ],
+            "bonne": 1,
+            "explication": "Cela demande le nom."
+          },
+          {
+            "q": "« How old are you? » demande…",
+            "choix": [
+              "comment tu vas",
+              "ton âge",
+              "ton nom",
+              "ton adresse"
+            ],
+            "bonne": 1,
+            "explication": "« How old are you? » = Quel âge as-tu ?"
+          },
+          {
+            "q": "« Where do you live? » demande…",
+            "choix": [
+              "où tu habites",
+              "quel âge tu as",
+              "ce que tu aimes",
+              "l'heure"
+            ],
+            "bonne": 0,
+            "explication": "« Where do you live? » = Où habites-tu ?"
+          },
+          {
+            "q": "Réponse à « How are you? » :",
+            "choix": [
+              "I'm fine, thank you",
+              "My name is Léa",
+              "I am 12",
+              "In Paris"
+            ],
+            "bonne": 0,
+            "explication": "On répond sur son état : I'm fine, thank you."
+          },
+          {
+            "q": "« Do you like pizza? » — réponse courte affirmative :",
+            "choix": [
+              "Yes, I do",
+              "Yes, I am",
+              "Yes, I have",
+              "Yes, I like"
+            ],
+            "bonne": 0,
+            "explication": "Réponse courte au présent simple : Yes, I do."
+          },
+          {
+            "q": "Quel mot interrogatif signifie « où » ?",
+            "choix": [
+              "What",
+              "Where",
+              "When",
+              "Who"
+            ],
+            "bonne": 1,
+            "explication": "« Where » = où."
+          },
+          {
+            "q": "Quel mot interrogatif signifie « quand » ?",
+            "choix": [
+              "Where",
+              "When",
+              "Who",
+              "Why"
+            ],
+            "bonne": 1,
+            "explication": "« When » = quand."
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : « ___ is your name? » (mot interrogatif pour le nom)",
+            "reponses": [
+              "what",
+              "what's"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« What is your name? »"
+          },
+          {
+            "type": "saisie",
+            "q": "Complète : « ___ do you live? » (mot interrogatif pour le lieu)",
+            "reponses": [
+              "where"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Where do you live? »"
+          }
+        ]
+      }
+    ]
   }
 ]

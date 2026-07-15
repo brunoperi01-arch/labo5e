@@ -6,8 +6,8 @@ React + Vite, installable sur mobile (PWA), progression sauvegardée sur l'appar
 ## Contenu
 
 - **2 niveaux** : CM2 et 5ᵉ, choisis au démarrage (sélecteur), avec progression séparée
-- 5 matières par niveau : Physique-Chimie, Mathématiques, SVT, Histoire-Géo, Français
-- 30 chapitres au total (15 par niveau), ~300 exercices (programmes officiels)
+- 6 matières par niveau : Physique-Chimie, Mathématiques, SVT, Histoire-Géo, Français, Anglais
+- 36 chapitres au total (18 par niveau), ~350 exercices (programmes officiels)
 - Fiche de révision + quiz par chapitre (QCM et exercices à compléter)
 - Points, bonus de série, médailles (Or / Argent / Bronze)
 - **Défi du jour** : une matière tirée chaque jour, objectif de 100 points à atteindre (change à minuit)

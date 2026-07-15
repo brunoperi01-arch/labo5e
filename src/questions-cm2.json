@@ -1867,5 +1867,345 @@
         ]
       }
     ]
+  },
+  {
+    "id": "anglais",
+    "nom": "Anglais",
+    "icone": "🇬🇧",
+    "couleur": "#E11D48",
+    "chapitres": [
+      {
+        "id": "vocabulaire-cm2",
+        "titre": "Vocabulaire de base",
+        "sous": "Couleurs, animaux, objets",
+        "couleur": "#E11D48",
+        "fiche": [
+          "Les couleurs : red (rouge), blue (bleu), green (vert), yellow (jaune), black (noir), white (blanc).",
+          "Les animaux : cat (chat), dog (chien), bird (oiseau), fish (poisson), horse (cheval).",
+          "L'école : book (livre), pen (stylo), school (école), bag (sac).",
+          "La maison : house (maison), door (porte), table (table), chair (chaise).",
+          "Pour dire « un/une » devant un mot : a (a cat = un chat, a dog = un chien)."
+        ],
+        "questions": [
+          {
+            "q": "Que veut dire « red » ?",
+            "choix": [
+              "bleu",
+              "rouge",
+              "vert",
+              "noir"
+            ],
+            "bonne": 1,
+            "explication": "« Red » = rouge."
+          },
+          {
+            "q": "Comment dit-on « chien » ?",
+            "choix": [
+              "cat",
+              "dog",
+              "bird",
+              "fish"
+            ],
+            "bonne": 1,
+            "explication": "« Dog » = chien."
+          },
+          {
+            "q": "Que veut dire « book » ?",
+            "choix": [
+              "stylo",
+              "livre",
+              "sac",
+              "école"
+            ],
+            "bonne": 1,
+            "explication": "« Book » = livre."
+          },
+          {
+            "q": "Comment dit-on « chat » ?",
+            "choix": [
+              "dog",
+              "cat",
+              "horse",
+              "bird"
+            ],
+            "bonne": 1,
+            "explication": "« Cat » = chat."
+          },
+          {
+            "q": "Que veut dire « house » ?",
+            "choix": [
+              "porte",
+              "maison",
+              "table",
+              "chaise"
+            ],
+            "bonne": 1,
+            "explication": "« House » = maison."
+          },
+          {
+            "q": "Comment dit-on « bleu » ?",
+            "choix": [
+              "blue",
+              "black",
+              "green",
+              "white"
+            ],
+            "bonne": 0,
+            "explication": "« Blue » = bleu."
+          },
+          {
+            "q": "Que veut dire « school » ?",
+            "choix": [
+              "maison",
+              "école",
+              "sac",
+              "livre"
+            ],
+            "bonne": 1,
+            "explication": "« School » = école."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « chat » en anglais ? (3 lettres)",
+            "reponses": [
+              "cat",
+              "a cat"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Cat » = chat."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « rouge » en anglais ?",
+            "reponses": [
+              "red"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Red » = rouge."
+          }
+        ]
+      },
+      {
+        "id": "nombres-cm2",
+        "titre": "Les nombres",
+        "sous": "Compter de 1 à 12",
+        "couleur": "#F43F5E",
+        "fiche": [
+          "1 one, 2 two, 3 three, 4 four, 5 five, 6 six.",
+          "7 seven, 8 eight, 9 nine, 10 ten, 11 eleven, 12 twelve.",
+          "Pour demander l'âge : How old are you? (Quel âge as-tu ?).",
+          "Pour répondre : I am ten (J'ai dix ans).",
+          "« How many? » veut dire « Combien ? »."
+        ],
+        "questions": [
+          {
+            "q": "Que veut dire « three » ?",
+            "choix": [
+              "deux",
+              "trois",
+              "quatre",
+              "cinq"
+            ],
+            "bonne": 1,
+            "explication": "« Three » = trois."
+          },
+          {
+            "q": "Comment dit-on « cinq » ?",
+            "choix": [
+              "four",
+              "five",
+              "six",
+              "nine"
+            ],
+            "bonne": 1,
+            "explication": "« Five » = cinq."
+          },
+          {
+            "q": "Que veut dire « ten » ?",
+            "choix": [
+              "dix",
+              "deux",
+              "douze",
+              "huit"
+            ],
+            "bonne": 0,
+            "explication": "« Ten » = dix."
+          },
+          {
+            "q": "Comment dit-on « huit » ?",
+            "choix": [
+              "eight",
+              "eighteen",
+              "eighty",
+              "eleven"
+            ],
+            "bonne": 0,
+            "explication": "« Eight » = huit."
+          },
+          {
+            "q": "Que veut dire « twelve » ?",
+            "choix": [
+              "deux",
+              "dix",
+              "douze",
+              "vingt"
+            ],
+            "bonne": 2,
+            "explication": "« Twelve » = douze."
+          },
+          {
+            "q": "« How old are you? » veut dire…",
+            "choix": [
+              "Comment tu t'appelles ?",
+              "Quel âge as-tu ?",
+              "Où habites-tu ?",
+              "Comment vas-tu ?"
+            ],
+            "bonne": 1,
+            "explication": "« How old are you? » = Quel âge as-tu ?"
+          },
+          {
+            "q": "Quel nombre vient après « seven » ?",
+            "choix": [
+              "six",
+              "eight",
+              "nine",
+              "ten"
+            ],
+            "bonne": 1,
+            "explication": "Après seven (7) vient eight (8)."
+          },
+          {
+            "type": "saisie",
+            "q": "Écris « two » en chiffre.",
+            "reponses": [
+              "2"
+            ],
+            "placeholder": "un chiffre",
+            "explication": "« Two » = 2."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « six » en anglais ? (identique au français à l'écrit)",
+            "reponses": [
+              "six"
+            ],
+            "placeholder": "un mot anglais",
+            "explication": "« Six » = six."
+          }
+        ]
+      },
+      {
+        "id": "saluer-cm2",
+        "titre": "Saluer et se présenter",
+        "sous": "Hello, my name is…",
+        "couleur": "#BE123C",
+        "fiche": [
+          "Dire bonjour : Hello / Hi. Dire au revoir : Goodbye / Bye.",
+          "Se présenter : My name is… (Je m'appelle…).",
+          "Demander : What's your name? (Comment tu t'appelles ?).",
+          "Politesse : Please (s'il te plaît), Thank you (merci), Sorry (désolé).",
+          "Répondre : Yes (oui), No (non)."
+        ],
+        "questions": [
+          {
+            "q": "Que veut dire « Hello » ?",
+            "choix": [
+              "au revoir",
+              "bonjour",
+              "merci",
+              "non"
+            ],
+            "bonne": 1,
+            "explication": "« Hello » = bonjour."
+          },
+          {
+            "q": "Comment dit-on « merci » ?",
+            "choix": [
+              "please",
+              "sorry",
+              "thank you",
+              "yes"
+            ],
+            "bonne": 2,
+            "explication": "« Thank you » = merci."
+          },
+          {
+            "q": "« My name is Tom » veut dire…",
+            "choix": [
+              "J'ai un chien",
+              "Je m'appelle Tom",
+              "J'aime Tom",
+              "Où est Tom ?"
+            ],
+            "bonne": 1,
+            "explication": "« My name is… » = Je m'appelle…"
+          },
+          {
+            "q": "Que veut dire « Goodbye » ?",
+            "choix": [
+              "bonjour",
+              "au revoir",
+              "merci",
+              "oui"
+            ],
+            "bonne": 1,
+            "explication": "« Goodbye » = au revoir."
+          },
+          {
+            "q": "Comment dit-on « s'il te plaît » ?",
+            "choix": [
+              "please",
+              "sorry",
+              "yes",
+              "hello"
+            ],
+            "bonne": 0,
+            "explication": "« Please » = s'il te plaît."
+          },
+          {
+            "q": "« What's your name? » demande…",
+            "choix": [
+              "ton âge",
+              "ton nom",
+              "où tu habites",
+              "l'heure"
+            ],
+            "bonne": 1,
+            "explication": "Cela demande ton nom."
+          },
+          {
+            "q": "Que veut dire « Yes » ?",
+            "choix": [
+              "non",
+              "oui",
+              "merci",
+              "pardon"
+            ],
+            "bonne": 1,
+            "explication": "« Yes » = oui."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment salue-t-on (bonjour) en anglais ? (5 lettres)",
+            "reponses": [
+              "hello",
+              "hi"
+            ],
+            "placeholder": "en anglais",
+            "explication": "« Hello » (ou « Hi »)."
+          },
+          {
+            "type": "saisie",
+            "q": "Comment dit-on « oui » en anglais ?",
+            "reponses": [
+              "yes"
+            ],
+            "placeholder": "en anglais",
+            "explication": "« Yes » = oui."
+          }
+        ]
+      }
+    ]
   }
 ]
